@@ -1,0 +1,4336 @@
+{
+  "schema_version": "1.0",
+  "title": "AI Hub Gateway — پروپوزال مهندسی نسخه 4.0",
+  "project_slug": "ai-hub-gateway",
+  "source_repo": "ostaddehdari/ai-hub-gateway",
+  "control_repo": "ostaddehdari/deployment-center",
+  "sources_reviewed": [
+    {
+      "type": "chat",
+      "description": "گفتگوی حاضر: تعریف محصول، سه گروه Provider، اولویت Gemini و DeepSeek، رابط React/GSAP و پنل مدیر"
+    },
+    {
+      "type": "artifact",
+      "description": "AI-Hub-Gateway-Stage1-v0.1.0.zip؛ فهرست فایل‌ها، app/main.py، README و ROADMAP خوانده شدند؛ تست مجدد اجرا نشده است"
+    },
+    {
+      "type": "web",
+      "description": "Gemini-API؛ کلاینت غیررسمی، مرجع تحقیق نه وابستگی تأییدشده",
+      "url": "https://github.com/HanaokaYuzu/Gemini-API"
+    },
+    {
+      "type": "web",
+      "description": "aiodeepseek؛ کلاینت API خصوصی، مرجع تحقیق",
+      "url": "https://github.com/boykopovar/aiodeepseek"
+    },
+    {
+      "type": "web",
+      "description": "Gemini API، سهمیه و هزینه",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "type": "web",
+      "description": "DeepSeek API رسمی",
+      "url": "https://api-docs.deepseek.com/"
+    },
+    {
+      "type": "web",
+      "description": "شرایط استفاده DeepSeek",
+      "url": "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html"
+    },
+    {
+      "type": "web",
+      "description": "OpenRouter PKCE",
+      "url": "https://openrouter.ai/docs/api/api-reference/o-auth/exchange-auth-code-for-api-key"
+    },
+    {
+      "type": "web",
+      "description": "GSAP",
+      "url": "https://github.com/greensock/gsap"
+    },
+    {
+      "type": "web",
+      "description": "shadcn/ui charts",
+      "url": "https://ui.shadcn.com/docs/components/base/chart"
+    },
+    {
+      "type": "web",
+      "description": "Ollama",
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "type": "web",
+      "description": "ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "type": "artifact",
+      "description": "proposal.md و proposal.json نسخه 2.0، بانک providers.csv و provider_models.csv و الحاقیه G4F موجود در گفتگو؛ استخراج مدل‌ها ناقص است."
+    },
+    {
+      "type": "artifact",
+      "description": "V3 proposal.md/JSON و بانک research از فایل‌های موجود خوانده و بازنگری شدند."
+    },
+    {
+      "type": "web",
+      "description": "Docker Compose و up --wait",
+      "url": "https://docs.docker.com/compose/"
+    },
+    {
+      "type": "github/web",
+      "description": "LiteLLM؛ متادیتای مخزن و تصمیم ادغام؛ بررسی کامل کد و مجوز انجام نشده",
+      "url": "https://www.litellm.ai/about"
+    },
+    {
+      "type": "github/web",
+      "description": "Portkey؛ متادیتای مخزن و تصمیم ادغام؛ بررسی کامل کد و مجوز انجام نشده",
+      "url": "https://github.com/Portkey-AI/gateway/blob/main/LICENSE"
+    },
+    {
+      "type": "github/web",
+      "description": "LibreChat؛ متادیتای مخزن و تصمیم ادغام؛ بررسی کامل کد و مجوز انجام نشده",
+      "url": "https://github.com/LibreChat-AI/LibreChat"
+    },
+    {
+      "type": "github/web",
+      "description": "Open WebUI؛ متادیتای مخزن و تصمیم ادغام؛ بررسی کامل کد و مجوز انجام نشده",
+      "url": "https://github.com/open-webui/docs/blob/main/docs/license.mdx"
+    },
+    {
+      "type": "github/web",
+      "description": "LobeHub؛ متادیتای مخزن و تصمیم ادغام؛ بررسی کامل کد و مجوز انجام نشده",
+      "url": "https://github.com/lobehub/lobehub/blob/canary/LICENSE"
+    },
+    {
+      "type": "github/web",
+      "description": "Dify؛ متادیتای مخزن و تصمیم ادغام؛ بررسی کامل کد و مجوز انجام نشده",
+      "url": "https://github.com/langgenius/dify"
+    },
+    {
+      "type": "github/web",
+      "description": "Langfuse؛ متادیتای مخزن و تصمیم ادغام؛ بررسی کامل کد و مجوز انجام نشده",
+      "url": "https://langfuse.com/self-hosting"
+    },
+    {
+      "type": "github/web",
+      "description": "Gemini-API؛ متادیتای مخزن و تصمیم ادغام؛ بررسی کامل کد و مجوز انجام نشده",
+      "url": "https://github.com/HanaokaYuzu/Gemini-API"
+    },
+    {
+      "type": "github/web",
+      "description": "aiodeepseek؛ متادیتای مخزن و تصمیم ادغام؛ بررسی کامل کد و مجوز انجام نشده",
+      "url": "https://github.com/boykopovar/aiodeepseek"
+    }
+  ],
+  "facts": [
+    "اولویت تحقیق Web Account، سپس Official API با اولویت OpenRouter و سپس OpenAI/Gemini، سپس Local GPU است.",
+    "MVP با Gemini و DeepSeek؛ Providerهای بعدی مستقل اضافه شوند.",
+    "رابط React و GSAP و داشبورد مدیریتی مدرن؛ مدیریت حرفه‌ای کاربران و API Token.",
+    "سیستم RTX 4090 با VRAM 24GB برای فاز محلی مدنظر است.",
+    "Stage1: FastAPI + SQLite، رمز Argon2، Fernet، توکن هش‌شده، ۶ endpoint ثابت Provider، رابط HTML ساده؛ بدون SSE، OAuth، نقش، سهمیه، تأیید اتصال و تاریخچه.",
+    "فقط G4F از runtime منع شده است؛ دیگر کتابخانه‌ها و کدهای دارای مجوز پس از بررسی مجازند؛ یک محصول، یک مخزن و نصب خودکار یکپارچه Docker.",
+    "بانک G4F فقط داده تحقیقاتی است؛ هیچ رکورد آن مجوز یا تضمین دسترسی محسوب نمی‌شود.",
+    "کاربر نصب بسیار آسان می‌خواهد؛ هیچ پروژه جانبی نباید جداگانه و دستی نصب شود."
+  ],
+  "assumptions": [
+    "نام ai-hub-gateway و مسیر مخزن ostaddehdari/ai-hub-gateway پیشنهادی؛ وجود/مالکیت مخزن تأیید نشده.",
+    "Modular monolith با یک image برنامه شامل React build و FastAPI و LiteLLM SDK؛ یک Compose project شامل app، PostgreSQL، Redis و worker از همان image؛ اجزای سنگین فقط profile اختیاری.",
+    "ثبت‌نام ایمیل و رمز، تأیید ایمیل، MFA مدیر؛ ارائه‌دهنده ایمیل و سیاست ثبت‌نام هنوز قطعی نیست.",
+    "اهداف بار و هزینه و retention در این سند معیارهای پیشنهادی برای staging هستند؛ نه SLA قرارداد.",
+    "محصول فارسی RTL و انگلیسی LTR؛ تم تیره و روشن، پیش‌فرض تیره حرفه‌ای."
+  ],
+  "open_questions": [
+    "مجوز کتبی یا مستند اتصال وب و ارائه API واسط به کاربران برای هر Provider چیست؟",
+    "دامنه و سرور نهایی، نوع میزبانی GPU، سیاست تجاری/حریم خصوصی و منطقه ارائه خدمت؟",
+    "مدل هزینه: BYOK صرف، تعرفه Gateway، اشتراک یا هر سه؟ واحد پول و درگاه پرداخت؟",
+    "نحوه انتقال کاربران و داده‌های نمونه Stage1؛ آیا داده واقعی وجود دارد؟",
+    "سقف هزینه و ظرفیت واقعی و ارائه‌دهنده SMTP؟"
+  ],
+  "problem": "کاربر برای هر مدل ناچار به کار با سرویس و اعتبارنامه مستقل است؛ سامانه باید اتصال مجاز حساب، UI یکپارچه و API توسعه‌دهندگان را با ایزوله‌سازی و هزینه شفاف فراهم کند.",
+  "objectives": [
+    {
+      "id": "OBJ-001",
+      "description": "دو Provider اولیه با قرارداد مشترک",
+      "measure": "تست زنده یک چت و SSE برای هر مسیر مجاز؛ مسیرهای غیرمجاز غیرفعال"
+    },
+    {
+      "id": "OBJ-002",
+      "description": "مالکیت مستقل اتصال و کلید هر کاربر",
+      "measure": "تمام تست‌های cross-tenant منفی و لغو کلید موفق"
+    },
+    {
+      "id": "OBJ-003",
+      "description": "تجربه کاربری ممتاز و داشبورد مدیریت",
+      "measure": "پذیرش UI در 390/768/1440 پیکسل و آزمون دسترس‌پذیری مسیرهای اصلی"
+    },
+    {
+      "id": "OBJ-004",
+      "description": "API قابل مصرف توسط برنامه‌های ثالث",
+      "measure": "تست SDK سازگار با OpenAI برای متن و SSE، با ثبت مصرف"
+    },
+    {
+      "id": "OBJ-005",
+      "description": "افزودن Provider بدون تغییر هسته",
+      "measure": "افزودن mock adapter فقط با ثبت manifest و تست contract"
+    },
+    {
+      "id": "OBJ-006",
+      "description": "نصب بدون وابستگی دستی",
+      "measure": "دو clean install روی Linux و Windows Docker Desktop، wizard و readiness با یک فرمان؛ صفر نصب دستی runtime."
+    }
+  ],
+  "actors": [
+    {
+      "id": "ACT-001",
+      "name": "کاربر عادی",
+      "permissions": [
+        "مدیریت پروفایل، اتصال حساب شخصی، گفتگو/فایل، ساخت کلید، مصرف و حذف داده خود"
+      ]
+    },
+    {
+      "id": "ACT-002",
+      "name": "توسعه‌دهنده",
+      "permissions": [
+        "همان کاربر",
+        " استفاده از کلید محدود به scope و مدل مجاز",
+        " بدون دسترسی مدیریت"
+      ]
+    },
+    {
+      "id": "ACT-003",
+      "name": "مالک Workspace",
+      "permissions": [
+        "مدیریت اعضا و سهمیه Workspace",
+        " بدون مشاهده اسرار اعضا"
+      ]
+    },
+    {
+      "id": "ACT-004",
+      "name": "اپراتور پشتیبانی",
+      "permissions": [
+        "مشاهده متادیتای سلامت و رخدادهای مجاز، بدون متن گفتگو یا کلید"
+      ]
+    },
+    {
+      "id": "ACT-005",
+      "name": "مدیر سامانه",
+      "permissions": [
+        "مدیریت کاربران، Provider registry، پلن و سیاست‌ها، گزارش",
+        " بدون دسترسی نمایش plaintext اسرار"
+      ]
+    },
+    {
+      "id": "ACT-006",
+      "name": "حساب سرویس Worker",
+      "permissions": [
+        "اجرای job محدود به شناسه tenant/job و دسترسی کوتاه‌عمر به secret لازم"
+      ]
+    }
+  ],
+  "scope": {
+    "mvp": [
+      "Gemini و DeepSeek؛ مسیرهای رسمی عملیاتی پس از smoke test و بررسی وب در اولویت تحقیق",
+      "مدیریت حساب‌ها، vault، API key حرفه‌ای، چت/SSE، history، usage، داشبورد مدیر، امنیت و پایلوت",
+      "بسته نصب یک مرحله‌ای، wizard راه‌اندازی، Gateway مبتنی بر LiteLLM SDK و کنترل‌های Hub؛ بدون سرویس Proxy جداگانه LiteLLM."
+    ],
+    "later": [
+      "تصویر، OCR، صوت و ویدئو، OpenRouter سپس OpenAI و سایر ارائه‌دهندگان، Ollama/ComfyUI، agent و workflow، تجاری‌سازی",
+      "تمام شناسه‌های بانک تحقیقاتی به صورت کاندیدا؛ نه وعده پیاده‌سازی عملی همه مسیرها.",
+      "Portkey جایگزین انتخابی، نه زنجیره اجباری؛ Langfuse self-host اختیاری؛ ادغام UI/Workflow پس از بررسی مجوز و سازگاری."
+    ],
+    "out_of_scope": [
+      "ذخیره رمز/کوکی حساب ثالث، عبور از کنترل دسترسی/MFA/CAPTCHA یا محدودیت سهمیه، بازعرضه بدون مجوز",
+      "اشتراک حساب بین کاربران، تضمین انتقال سهمیه وب یا هزینه کمتر، پرداخت واقعی بدون تصمیم",
+      "اجرای arbitrary code/custom node عمومی روی GPU",
+      "G4F به هر شکل اجرایی، نصب دستی پروژه‌های ثالث، چند سیستم هویت/صورتحساب موازی؛ استخراج توکن خصوصی یا دور زدن محدودیت سرویس."
+    ]
+  },
+  "requirements": [
+    {
+      "id": "FR-001",
+      "title": "ثبت‌نام و تأیید هویت",
+      "priority": "Must",
+      "description": "ایمیل canonical، رمز با Argon2id، لینک یک‌بارمصرف، پیام خطای عمومی، ثبت workspace شخصی در یک transaction.",
+      "acceptance_criteria": [
+        "ایمیل تکراری حساب دوم نسازد",
+        "توکن تأیید منقضی یا مصرف‌شده رد شود",
+        "هیچ رمز plaintext ذخیره نشود"
+      ],
+      "dependencies": [
+        "SEC-001"
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-FR-001"
+      ]
+    },
+    {
+      "id": "FR-002",
+      "title": "ورود، خروج و بازیابی",
+      "priority": "Must",
+      "description": "نشست مرورگر HttpOnly/Secure/SameSite، rotation، CSRF، خروج یک دستگاه یا همه، بازیابی بدون افشای وجود حساب.",
+      "acceptance_criteria": [
+        "پس از خروج درخواست محافظت‌شده 401 شود",
+        "رمز بازیابی‌شده نشست‌های قبلی را لغو کند",
+        "تکرار تلاش از حد مقرر 429 شود"
+      ],
+      "dependencies": [
+        "FR-001"
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-FR-002"
+      ]
+    },
+    {
+      "id": "FR-003",
+      "title": "RBAC و Workspace",
+      "priority": "Must",
+      "description": "عضویت و نقش صریح، tenant از هویت سرور نه body؛ کاربر شخصی و امکان توسعه تیمی.",
+      "acceptance_criteria": [
+        "شناسه شیء tenant دیگر 404 شود",
+        "کلید developer به عملیات admin دسترسی نداشته باشد",
+        "مدیر بدون MFA نتواند وارد پنل مدیر شود"
+      ],
+      "dependencies": [
+        "FR-002"
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-FR-003"
+      ]
+    },
+    {
+      "id": "FR-004",
+      "title": "مدیریت اتصال چند حساب",
+      "priority": "Must",
+      "description": "هر کاربر چند اتصال نام‌دار برای یک Provider، انتخاب پیش‌فرض و وضعیت مستقل. ورودی فقط مجوز صادرشده برای برنامه یا API key شخصی؛ رمز و کوکی خام دریافت نشود.",
+      "acceptance_criteria": [
+        "دو اتصال یک Provider جدا بمانند",
+        "اتصال مالک دیگر انتخاب نشود",
+        "قطع اتصال استفاده آینده را متوقف کند"
+      ],
+      "dependencies": [
+        "FR-003",
+        "SEC-002"
+      ],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-004"
+      ]
+    },
+    {
+      "id": "FR-005",
+      "title": "Registry و capability matrix",
+      "priority": "Must",
+      "description": "Provider، transport، مدل، قابلیت، سیاست مجوز، حالت health و قیمت/نوع مصرف؛ ثبت مدل از allowlist و discovery مجاز.",
+      "acceptance_criteria": [
+        "مدل غیرفعال یا قابلیت پشتیبانی‌نشده 422/503 ساختاریافته دهد",
+        "ثبت mock provider بدون تغییر route عمومی ممکن باشد"
+      ],
+      "dependencies": [
+        "FR-003"
+      ],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-005"
+      ]
+    },
+    {
+      "id": "FR-006",
+      "title": "گیت اتصال وب",
+      "priority": "Must",
+      "description": "ارزیابی Gemini-API و aiodeepseek از نظر مجوز، license، وابستگی و داده، صرفاً در آزمایشگاه مجاز؛ feature flag خاموش پیش‌فرض. فقط مسیر تأییدشده برای اتصال/استفاده واسط قابل فعال‌سازی است.",
+      "acceptance_criteria": [
+        "بدون مدرک مجوز و تست قرارداد، Web route غیرفعال بماند",
+        "خطای CAPTCHA/MFA/403/429 به توقف و اقدام مجاز کاربر منجر شود نه دور زدن",
+        "پنل وضعیت واقعی و دلیل عدم دسترسی را نشان دهد"
+      ],
+      "dependencies": [
+        "FR-005",
+        "SEC-006"
+      ],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-006"
+      ]
+    },
+    {
+      "id": "FR-007",
+      "title": "اتصال Gemini رسمی",
+      "priority": "Must",
+      "description": "Adapter Gemini رسمی با LiteLLM SDK یا Google GenAI مستقیم در صورت نیاز؛ verify credential، مدل/قابلیت و mapping خطا؛ free tier در صورت صلاحیت.",
+      "acceptance_criteria": [
+        "با کلید آزمایشی مجاز یک پاسخ زنده و SSE موفق",
+        "کلید نامعتبر upstream_auth_failed",
+        "کلید دیگر tenant استفاده نشود"
+      ],
+      "dependencies": [
+        "FR-004",
+        "FR-005"
+      ],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-007"
+      ]
+    },
+    {
+      "id": "FR-008",
+      "title": "اتصال DeepSeek رسمی",
+      "priority": "Must",
+      "description": "Adapter DeepSeek رسمی با LiteLLM SDK یا HTTPX Async مستقیم؛ مدل‌ها از مستندات/فهرست مجاز؛ ثبت usage و finish_reason.",
+      "acceptance_criteria": [
+        "چت و SSE زنده با حساب آزمایشی",
+        "429 و timeout کد استاندارد بگیرند",
+        "مصرف ناموجود unknown ثبت شود"
+      ],
+      "dependencies": [
+        "FR-004",
+        "FR-005"
+      ],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-008"
+      ]
+    },
+    {
+      "id": "FR-009",
+      "title": "موتور routing",
+      "priority": "Must",
+      "description": "ترتیب وب مجاز، API رسمی و محلی فقط بر اساس policy انتخاب کاربر، قابلیت و بودجه؛ هیچ fallback پنهان.",
+      "acceptance_criteria": [
+        "route غیرمجاز انتخاب نشود",
+        "تغییر provider پولی بدون opt-in رخ ندهد",
+        "route انتخاب‌شده در پاسخ و usage ثبت شود"
+      ],
+      "dependencies": [
+        "FR-005",
+        "FR-006"
+      ],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-009"
+      ]
+    },
+    {
+      "id": "FR-010",
+      "title": "Chat و تاریخچه",
+      "priority": "Must",
+      "description": "گفتگوی جدید، rename، archive، حذف، پیام چندمرحله‌ای، markdown/code امن، انتخاب اتصال و مدل، regenerate/stop.",
+      "acceptance_criteria": [
+        "گفتگو پس از refresh حفظ شود",
+        "کاربر فقط پیام خود را ببیند",
+        "HTML فعال اجرا نشود"
+      ],
+      "dependencies": [
+        "FR-003",
+        "FR-007",
+        "FR-008"
+      ],
+      "stage": 3,
+      "test_ids": [
+        "T-FR-010"
+      ]
+    },
+    {
+      "id": "FR-011",
+      "title": "Streaming و لغو",
+      "priority": "Must",
+      "description": "SSE متن، finish/error و request_id؛ backpressure و لغو client؛ تمایز پاسخ ناقص و نهایی.",
+      "acceptance_criteria": [
+        "قطع مرورگر lease را آزاد کند",
+        "پاسخ قطع‌شده partial ثبت شود",
+        "در هر جریان موفق فقط یک پایان وجود داشته باشد"
+      ],
+      "dependencies": [
+        "FR-009",
+        "FR-010"
+      ],
+      "stage": 3,
+      "test_ids": [
+        "T-FR-011"
+      ]
+    },
+    {
+      "id": "FR-012",
+      "title": "مدیریت کلید API واسط",
+      "priority": "Must",
+      "description": "کلید opaque نام‌دار با prefix، HMAC/hash، scope، allowlist مدل/اتصال، expiry، quota و rotation؛ نمایش فقط یک‌بار.",
+      "acceptance_criteria": [
+        "لیست فقط prefix نشان دهد",
+        "کلید لغوشده بلافاصله برای درخواست جدید 401 شود",
+        "کلید read-only اجازه inference ندهد",
+        "کلید منقضی رد شود"
+      ],
+      "dependencies": [
+        "FR-003",
+        "SEC-002"
+      ],
+      "stage": 3,
+      "test_ids": [
+        "T-FR-012"
+      ]
+    },
+    {
+      "id": "FR-013",
+      "title": "API سازگار OpenAI",
+      "priority": "Must",
+      "description": "GET models و POST chat/completions متن و SSE؛ ورودی دقیق، request_id و error استاندارد؛ قابلیت‌های ناموجود رد شوند.",
+      "acceptance_criteria": [
+        "SDK رسمی با base_url سفارشی متن و stream دریافت کند",
+        "پارامتر پشتیبانی‌نشده 422 شود",
+        "عدم احراز هویت 401"
+      ],
+      "dependencies": [
+        "FR-009",
+        "FR-011",
+        "FR-012"
+      ],
+      "stage": 3,
+      "test_ids": [
+        "T-FR-013"
+      ]
+    },
+    {
+      "id": "FR-014",
+      "title": "سهمیه و هزینه",
+      "priority": "Must",
+      "description": "رزرو اتمیک بودجه قبل از درخواست، ledger مصرف، هزینه قطعی/برآوردی/نامعلوم، نرخ و concurrency per tenant/key/account.",
+      "acceptance_criteria": [
+        "دو درخواست همزمان از سقف عبور نکنند",
+        "retry یک درخواست ledger دوباره نسازد",
+        "مصرف نامعلوم صفر نمایش داده نشود"
+      ],
+      "dependencies": [
+        "FR-012"
+      ],
+      "stage": 3,
+      "test_ids": [
+        "T-FR-014"
+      ]
+    },
+    {
+      "id": "FR-015",
+      "title": "پنل کاربر",
+      "priority": "Must",
+      "description": "overview، اتصال‌ها، گفتگو، کلیدها، usage، تنظیمات امنیت، جلسات و فایل؛ RTL و responsive.",
+      "acceptance_criteria": [
+        "مسیر ثبت‌نام تا چت و صدور کلید با Playwright کامل شود",
+        "حالت خالی/خطا/loading قابل استفاده باشد"
+      ],
+      "dependencies": [
+        "FR-001",
+        "FR-010",
+        "FR-012"
+      ],
+      "stage": 3,
+      "test_ids": [
+        "T-FR-015"
+      ]
+    },
+    {
+      "id": "FR-016",
+      "title": "داشبورد مدیر",
+      "priority": "Must",
+      "description": "KPI کاربر فعال، درخواست، هزینه معلوم، latency p95، error rate، health، صف و رخداد امنیتی؛ فیلتر بازه و provider؛ مدیریت disable و quota.",
+      "acceptance_criteria": [
+        "نمودار با داده fixture و aggregate DB تطابق داشته باشد",
+        "مدیر نتواند کلید یا متن خصوصی ببیند",
+        "تغییر policy audit شود"
+      ],
+      "dependencies": [
+        "FR-003",
+        "FR-014"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-FR-016"
+      ]
+    },
+    {
+      "id": "FR-017",
+      "title": "Audit و گزارش مصرف",
+      "priority": "Must",
+      "description": "لاگ ساختاریافته بدون prompt/secret؛ usage روزانه، خروجی CSV محدود به tenant؛ audit append-only و فیلتر.",
+      "acceptance_criteria": [
+        "export tenant دیگر ممنوع",
+        "لاگ نمونه فاقد توکن و prompt",
+        "رخداد کلید و تغییر نقش با actor و زمان ثبت شود"
+      ],
+      "dependencies": [
+        "FR-012",
+        "FR-014"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-FR-017"
+      ]
+    },
+    {
+      "id": "FR-018",
+      "title": "فایل و Vision",
+      "priority": "Should",
+      "description": "upload محدود، فایل quarantine، MIME sniff، scan، مالکیت object storage؛ تصویر به مدل دارای vision.",
+      "acceptance_criteria": [
+        "فایل آلوده یا oversize رد شود",
+        "URL امضاشده منقضی شود",
+        "مدل text-only تصویر را رد کند"
+      ],
+      "dependencies": [
+        "FR-005",
+        "SEC-005"
+      ],
+      "stage": 5,
+      "test_ids": [
+        "T-FR-018"
+      ]
+    },
+    {
+      "id": "FR-019",
+      "title": "OCR و تحلیل سند",
+      "priority": "Should",
+      "description": "قرارداد job و خروجی صفحات/متن؛ Gemini مجاز یا OCR محلی بعدی؛ برچسب روش و confidence در صورت ارائه.",
+      "acceptance_criteria": [
+        "نمونه فارسی و انگلیسی با متن مرجع benchmark شود",
+        "حذف فایل خروجی مرتبط را طبق retention پاک کند"
+      ],
+      "dependencies": [
+        "FR-018"
+      ],
+      "stage": 5,
+      "test_ids": [
+        "T-FR-019"
+      ]
+    },
+    {
+      "id": "FR-020",
+      "title": "استودیو تصویر",
+      "priority": "Should",
+      "description": "تولید و ویرایش تصویر فقط مدل دارای قابلیت؛ job، progress، cancel و gallery خصوصی.",
+      "acceptance_criteria": [
+        "job مالک دیگر قابل مشاهده نباشد",
+        "مدل فاقد image_gen فعال نباشد",
+        "خروجی ناقص success نشود"
+      ],
+      "dependencies": [
+        "FR-018",
+        "FR-023"
+      ],
+      "stage": 5,
+      "test_ids": [
+        "T-FR-020"
+      ]
+    },
+    {
+      "id": "FR-021",
+      "title": "OpenRouter",
+      "priority": "Should",
+      "description": "اولین provider جدید بعد از MVP؛ BYOK و OAuth PKCE مجاز برنامه با رضایت، state و callback کنترل‌شده.",
+      "acceptance_criteria": [
+        "اکانت تست یک اتصال مستقل و پاسخ موفق",
+        "callback replay یا state mismatch رد شود"
+      ],
+      "dependencies": [
+        "FR-004",
+        "FR-005",
+        "FR-013"
+      ],
+      "stage": 6,
+      "test_ids": [
+        "T-FR-021"
+      ]
+    },
+    {
+      "id": "FR-022",
+      "title": "OpenAI و دیگر API رسمی",
+      "priority": "Should",
+      "description": "OpenAI سپس توسعه اتصال رسمی Gemini و افزودن Claude، Qwen، Kimi، Z.ai و دیگران به صورت مستقل.",
+      "acceptance_criteria": [
+        "هر adapter contract suite و live smoke مجاز و manifest capability را بگذراند"
+      ],
+      "dependencies": [
+        "FR-005",
+        "FR-021"
+      ],
+      "stage": 6,
+      "test_ids": [
+        "T-FR-022"
+      ]
+    },
+    {
+      "id": "FR-023",
+      "title": "پردازش غیرهم‌زمان job",
+      "priority": "Should",
+      "description": "صف Taskiq/Redis، status queued/running/succeeded/failed/canceled، lease، retry محدود و dead-letter.",
+      "acceptance_criteria": [
+        "restart worker job را گم نکند",
+        "درخواست تکراری job دوم ایجاد نکند",
+        "cancel وضعیت واقعی را نشان دهد"
+      ],
+      "dependencies": [
+        "FR-014"
+      ],
+      "stage": 5,
+      "test_ids": [
+        "T-FR-023"
+      ]
+    },
+    {
+      "id": "FR-024",
+      "title": "Local GPU node",
+      "priority": "Should",
+      "description": "Agent خصوصی روی RTX4090، احراز هویت سرویس، outbound اتصال امن، Ollama اول و ComfyUI بعد؛ concurrency محدود و workflow allowlist.",
+      "acceptance_criteria": [
+        "مدل محلی از اینترنت عمومی مستقیم قابل دسترسی نباشد",
+        "OOM به خطای قابل فهم و آزادسازی slot منجر شود",
+        "job tenantها جدا باشد"
+      ],
+      "dependencies": [
+        "FR-005",
+        "FR-023"
+      ],
+      "stage": 7,
+      "test_ids": [
+        "T-FR-024"
+      ]
+    },
+    {
+      "id": "FR-025",
+      "title": "صوت و ویدئو",
+      "priority": "Could",
+      "description": "ASR/TTS/video بر پایه قابلیت مجاز Provider و GPU؛ فایل صوتی، زمان‌بندی، job و API تخصصی.",
+      "acceptance_criteria": [
+        "فایل تست مجاز ASR خروجی بدهد",
+        "در job طولانی status و timeout و مالکیت صحیح باشند"
+      ],
+      "dependencies": [
+        "FR-018",
+        "FR-023",
+        "FR-024"
+      ],
+      "stage": 8,
+      "test_ids": [
+        "T-FR-025"
+      ]
+    },
+    {
+      "id": "FR-026",
+      "title": "چرخه داده و حریم خصوصی",
+      "priority": "Must",
+      "description": "export داده شخصی، حذف حساب/اتصال و گفتگو، retention قابل تنظیم، رضایت ارسال به Provider، توضیح سیاست داده.",
+      "acceptance_criteria": [
+        "حذف حساب ورود و کلیدها را متوقف کند",
+        "job پاکسازی قابل پیگیری",
+        "کاربر پیش از انتقال محتوا به سرویس جدید مطلع شود"
+      ],
+      "dependencies": [
+        "FR-003",
+        "SEC-003"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-FR-026"
+      ]
+    },
+    {
+      "id": "FR-027",
+      "title": "قابلیت مقایسه مدل‌ها",
+      "priority": "Could",
+      "description": "ارسال پیام به چند مدل با opt-in جداگانه و سقف هزینه، نمایش نتیجه کنار هم.",
+      "acceptance_criteria": [
+        "برای دو مدل دو usage مستقل ثبت شود",
+        "خطای یکی پاسخ دیگر را از بین نبرد"
+      ],
+      "dependencies": [
+        "FR-011",
+        "FR-014"
+      ],
+      "stage": 8,
+      "test_ids": [
+        "T-FR-027"
+      ]
+    },
+    {
+      "id": "FR-028",
+      "title": "پلن و تجاری‌سازی",
+      "priority": "Could",
+      "description": "تعرفه Gateway از هزینه upstream جدا؛ اشتراک، صورتحساب و پرداخت پس از تصمیم تجاری.",
+      "acceptance_criteria": [
+        "صورت حساب به ledger قابل تطبیق باشد",
+        "بدون رضایت تراکنش یا شارژ رخ ندهد"
+      ],
+      "dependencies": [
+        "FR-014",
+        "FR-017"
+      ],
+      "stage": 8,
+      "test_ids": [
+        "T-FR-028"
+      ]
+    },
+    {
+      "id": "FR-029",
+      "title": "استقلال از G4F و محصول یکپارچه",
+      "priority": "Must",
+      "description": "یک مخزن، یک release، یک سیستم حساب و UI؛ استفاده از LiteLLM و سایر اجزای مجاز؛ فقط G4F runtime ممنوع.",
+      "acceptance_criteria": [
+        "SBOM و lockfile فاقد G4F مستقیم یا transitive؛ build از monorepo و نصب پایه بدون نصب دستی پروژه ثالث موفق."
+      ],
+      "dependencies": [],
+      "stage": 1,
+      "test_ids": [
+        "T-FR-029"
+      ]
+    },
+    {
+      "id": "FR-030",
+      "title": "بانک مدل canonical و alias",
+      "priority": "Must",
+      "description": "مدل، شناسه upstream، route و alias جدا؛ شناسه canonical پایدار، تاریخ کشف، provenance و قابلیت ثبت شود.",
+      "acceptance_criteria": [
+        "دو route برای یک مدل بدون تداخل ثبت شوند؛ alias مبهم رد شود؛ رکورد تأییدنشده در models عمومی نمایش داده نشود."
+      ],
+      "dependencies": [],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-030"
+      ]
+    },
+    {
+      "id": "FR-031",
+      "title": "کشف مدل و قابلیت",
+      "priority": "Must",
+      "description": "کشف از endpoint یا manifest مجاز با TTL؛ ثبت snapshot و diff؛ حذف upstream موجب غیرفعال‌سازی کنترل‌شده شود.",
+      "acceptance_criteria": [
+        "mock تغییر مدل، منقضی شدن snapshot و خطای discovery را پوشش دهد؛ آخرین داده با برچسب stale نمایش داده شود."
+      ],
+      "dependencies": [],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-031"
+      ]
+    },
+    {
+      "id": "FR-032",
+      "title": "گیت تحقیق و onboarding Provider",
+      "priority": "Must",
+      "description": "وارد کردن بانک G4F صرفاً research؛ بازبینی مجوز اتصال، بازعرضه، منبع و تست پیش از فعال‌سازی.",
+      "acceptance_criteria": [
+        "رکورد research_only حتی با admin request بدون evidence و تایید مستقل route نشود."
+      ],
+      "dependencies": [],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-032"
+      ]
+    },
+    {
+      "id": "FR-033",
+      "title": "مسیریابی سیاست‌محور",
+      "priority": "Must",
+      "description": "فیلتر مالکیت، مجوز، scope، modality، بودجه و سلامت؛ امتیازدهی قابل توضیح؛ انتخاب حساب مشخص و عدم گردش حساب برای دورزدن سهمیه.",
+      "acceptance_criteria": [
+        "mock route نامجاز، حساب tenant دیگر و fallback پولی بدون رضایت رد شوند؛ دلیل انتخاب ثبت شود."
+      ],
+      "dependencies": [],
+      "stage": 3,
+      "test_ids": [
+        "T-FR-033"
+      ]
+    },
+    {
+      "id": "FR-034",
+      "title": "مقاومت و کنترل جریان",
+      "priority": "Must",
+      "description": "timeout، circuit breaker، cancellation، bounded queue و retry محدود برای خطای گذرا قبل از اولین chunk؛ 429 با Retry-After و عدم دور زدن. مالک واحد retry: Hub؛ retry داخلی SDK غیرفعال یا محدود به همان بودجه؛ Portkey در صورت انتخاب جایگزین transport می‌شود، نه لایه retry دوم.",
+      "acceptance_criteria": [
+        "با fault injection breaker باز شود، پس از cooldown probe کنترل‌شده انجام شود؛ بعد از اولین chunk retry نشود."
+      ],
+      "dependencies": [],
+      "stage": 3,
+      "test_ids": [
+        "T-FR-034"
+      ]
+    },
+    {
+      "id": "FR-035",
+      "title": "پروتکل رویداد مشترک",
+      "priority": "Must",
+      "description": "eventهای start، delta، usage، error، done و media/job با sequence؛ serializer سازگار OpenAI جدا از adapter.",
+      "acceptance_criteria": [
+        "mock متن و خطا و لغو به خروجی معتبر SSE تبدیل شوند؛ upstream payload حساس به client منتقل نشود."
+      ],
+      "dependencies": [],
+      "stage": 3,
+      "test_ids": [
+        "T-FR-035"
+      ]
+    },
+    {
+      "id": "FR-036",
+      "title": "مدیریت Provider از داشبورد",
+      "priority": "Must",
+      "description": "نمایش حساب‌ها به صورت metadata، سلامت، قابلیت، قیمت با provenance، وضعیت research/approved/disabled و kill switch؛ بدون نمایش اسرار.",
+      "acceptance_criteria": [
+        "اپراتور secret نبیند؛ kill switch درخواست جدید را رد کند؛ تغییر وضعیت audit شود."
+      ],
+      "dependencies": [],
+      "stage": 4,
+      "test_ids": [
+        "T-FR-036"
+      ]
+    },
+    {
+      "id": "FR-037",
+      "title": "افزودن تدریجی کل بانک",
+      "priority": "Must",
+      "description": "پس از MVP هر کاندیدا در یک PR با manifest و contract tests و review مستقل؛ OpenRouter نخستین API رسمی جدید.",
+      "acceptance_criteria": [
+        "افزودن mock adapter بدون تغییر هسته؛ هر Provider فقط با قبولی گیت enabled شود؛ موارد غیرمجاز disabled یا rejected بمانند."
+      ],
+      "dependencies": [],
+      "stage": 6,
+      "test_ids": [
+        "T-FR-037"
+      ]
+    },
+    {
+      "id": "FR-038",
+      "title": "نصب یک‌مرحله‌ای Docker",
+      "priority": "Must",
+      "description": "نصب با install.sh یا install.ps1؛ preflight Docker/Compose، فضای دیسک و پورت؛ تولید اسرار در نخستین اجرا، pull image نسخه‌دار، migration و health؛ بدون نصب Python/Node/DB دستی.",
+      "acceptance_criteria": [
+        "روی میزبان تمیز Linux و Windows Docker Desktop با یک فرمان، صفحه wizard و readiness در دسترس؛ اجرای دوباره داده یا کلید را بازنویسی نکند."
+      ],
+      "dependencies": [
+        "FR-029"
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-FR-038"
+      ]
+    },
+    {
+      "id": "FR-039",
+      "title": "ادغام LiteLLM SDK",
+      "priority": "Must",
+      "description": "Wrapper async داخل app؛ دریافت credential متعلق به request از vault، normalize، timeout و telemetry؛ API عمومی و ledger مالکیت Hub؛ بدون proxy مستقل.",
+      "acceptance_criteria": [
+        "mock و live مجاز Gemini/DeepSeek؛ همزمانی دو tenant بدون نشت credential؛ retry دوبل و fallback بدون رضایت رخ ندهد."
+      ],
+      "dependencies": [
+        "FR-004",
+        "FR-005",
+        "FR-029"
+      ],
+      "stage": 2,
+      "test_ids": [
+        "T-FR-039"
+      ]
+    },
+    {
+      "id": "FR-040",
+      "title": "Wizard راه‌اندازی",
+      "priority": "Must",
+      "description": "bootstrap یکبارمصرف محدود به loopback یا token کوتاه‌عمر؛ ساخت اولین مدیر با MFA و تنظیم ثبت‌نام، زبان، اتصال؛ پس از پایان قفل شود.",
+      "acceptance_criteria": [
+        "از نصب تازه مدیر ساخته شود؛ درخواست bootstrap دوم و دسترسی غیرمجاز رد شوند؛ هیچ رمز پیش‌فرض مشترک نباشد."
+      ],
+      "dependencies": [
+        "FR-001",
+        "FR-038"
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-FR-040"
+      ]
+    },
+    {
+      "id": "FR-041",
+      "title": "ارتقا و پشتیبان‌گیری یکپارچه",
+      "priority": "Must",
+      "description": "اسکریپت update/backup/restore/rollback با snapshot DB و metadata، نسخه image، migration سازگار و گزارش بدون اسرار.",
+      "acceptance_criteria": [
+        "upgrade آزمایشی از نسخه قبل، rollback با حفظ داده در حالت سازگار؛ restore در محیط جدا، کلید ثابت و داده قابل خواندن."
+      ],
+      "dependencies": [
+        "FR-038"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-FR-041"
+      ]
+    },
+    {
+      "id": "FR-042",
+      "title": "پروفایل‌های اختیاری",
+      "priority": "Should",
+      "description": "base مستقل؛ media و observability فقط با flag؛ Langfuse یا Portkey در صورت تصویب به صورت داخلی، بدون نصب دستی؛ GPU روی میزبان دارای سخت‌افزار.",
+      "acceptance_criteria": [
+        "base بدون سرویس اختیاری سالم؛ روشن/خاموش کردن profile داده کاربران را تغییر ندهد؛ پورت داخلی عمومی نشود."
+      ],
+      "dependencies": [
+        "FR-038"
+      ],
+      "stage": 5,
+      "test_ids": [
+        "T-FR-042"
+      ]
+    },
+    {
+      "id": "FR-043",
+      "title": "دروازه ادغام و مجوز کتابخانه‌ها",
+      "priority": "Must",
+      "description": "ثبت نام، نسخه/commit، مجوز، notice، CVE، نحوه استفاده، مالک و گزینه جایگزین؛ بررسی اجزای LibreChat/Open WebUI/LobeHub/Dify/Langfuse/Portkey قبل از merge.",
+      "acceptance_criteria": [
+        "CI برای dependency یا کد vendor بدون review و notice لازم fail؛ G4F مسدود؛ اجزای دارای مجوز محدود بدون approval وارد release نشوند."
+      ],
+      "dependencies": [
+        "FR-029"
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-FR-043"
+      ]
+    },
+    {
+      "id": "FR-044",
+      "title": "گزارش و tracing داخلی",
+      "priority": "Must",
+      "description": "OpenTelemetry و گزارش مصرف از ledger؛ Langfuse SDK اختیاری و بدون prompt/secret به صورت پیش‌فرض؛ عدم وابستگی readiness به آن.",
+      "acceptance_criteria": [
+        "خاموش بودن telemetry چت را مختل نکند؛ request id بین audit و metrics مرتبط باشد؛ تست redaction موفق."
+      ],
+      "dependencies": [
+        "FR-017"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-FR-044"
+      ]
+    },
+    {
+      "id": "FR-045",
+      "title": "ادغام انتخابی Workflow و UI",
+      "priority": "Could",
+      "description": "استفاده از اجزای مجاز UI/Workflow با همان identity و API؛ Dify تنها پس از مجوز مناسب؛ هیچ دیتابیس کاربران یا login موازی.",
+      "acceptance_criteria": [
+        "یک نشست و یک API key؛ عدم دسترسی بین tenantها؛ اگر مجوز/سازگاری تأیید نشد قابلیت مستقل پیاده یا به تعویق افتد."
+      ],
+      "dependencies": [
+        "FR-043"
+      ],
+      "stage": 8,
+      "test_ids": [
+        "T-FR-045"
+      ]
+    }
+  ],
+  "nonfunctional_requirements": [
+    {
+      "id": "NFR-001",
+      "title": "کارایی Gateway",
+      "priority": "Must",
+      "description": "پیشنهاد staging: 50 کاربر همزمان و 20 rps درخواست سبک؛ زمان upstream جدا اندازه‌گیری شود.",
+      "acceptance_criteria": [
+        "p95 overhead درخواست mock زیر 300ms، نرخ خطای داخلی کمتر از 1% در تست 10 دقیقه‌ای"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-NFR-001"
+      ]
+    },
+    {
+      "id": "NFR-002",
+      "title": "Async واقعی",
+      "priority": "Must",
+      "description": "Async HTTP pool و async DB؛ عملیات CPU و فایل سنگین در worker؛ semaphore و timeout.",
+      "acceptance_criteria": [
+        "تست بار جریان همزمان event loop را مسدود نکند؛اندازه pool و زمان timeout قابل تنظیم باشد"
+      ],
+      "stage": 3,
+      "test_ids": [
+        "T-NFR-002"
+      ]
+    },
+    {
+      "id": "NFR-003",
+      "title": "دسترس‌پذیری و ظاهر",
+      "priority": "Must",
+      "description": "WCAG 2.2 AA هدف مسیرهای اصلی؛ RTL/LTR، keyboard، focus، contrast، reduced motion.",
+      "acceptance_criteria": [
+        "تست axe بدون خطای critical و مرور دستی سه breakpoint؛ GSAP در reduced-motion متوقف یا ساده شود"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-NFR-003"
+      ]
+    },
+    {
+      "id": "NFR-004",
+      "title": "قابلیت نگهداری",
+      "priority": "Must",
+      "description": "typing، TS strict، lint، dependency pin، تست قرارداد Adapter.",
+      "acceptance_criteria": [
+        "CI lint/typecheck/unit/integration/build موفق و افزودن mock adapter بدون تغییر هسته"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-NFR-004"
+      ]
+    },
+    {
+      "id": "NFR-005",
+      "title": "بازیابی",
+      "priority": "Must",
+      "description": "پیشنهاد RPO 24h و RTO 4h برای پایلوت؛ backup رمزنگاری و جدا از DB.",
+      "acceptance_criteria": [
+        "تمرین restore در staging و گزارش زمان و تطابق تعداد رکوردها"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-NFR-005"
+      ]
+    },
+    {
+      "id": "SEC-001",
+      "title": "هویت و نشست",
+      "priority": "Must",
+      "description": "Argon2id، MFA مدیر، CSRF، rate limit، rotation و session revocation.",
+      "acceptance_criteria": [
+        "تست brute force محدود، CSRF مردود و نقش مدیر بدون MFA غیرقابل استفاده"
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-SEC-001"
+      ]
+    },
+    {
+      "id": "SEC-002",
+      "title": "Vault و کلیدها",
+      "priority": "Must",
+      "description": "کلیدهای upstream رمزنگاری envelope با DEK و KEK خارج DB؛ HMAC کلید Hub با pepper جدا؛ log redaction.",
+      "acceptance_criteria": [
+        "اسکن dump/log/browser storage فاقد plaintext، تست rotation بدون از دست رفتن اتصال و لغو کلید"
+      ],
+      "stage": 3,
+      "test_ids": [
+        "T-SEC-002"
+      ]
+    },
+    {
+      "id": "SEC-003",
+      "title": "Tenant isolation",
+      "priority": "Must",
+      "description": "مالکیت در query و FK مرکب؛ RLS دفاع ثانویه روی جداول tenant-owned.",
+      "acceptance_criteria": [
+        "تست خواندن/نوشتن/export/stream با ID tenant دیگر شکست بخورد"
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-SEC-003"
+      ]
+    },
+    {
+      "id": "SEC-004",
+      "title": "شبکه و SSRF",
+      "priority": "Must",
+      "description": "مقصدهای ثابت allowlist، TLS verify، منع redirect نامجاز و user-supplied endpoint؛ local node شبکه خصوصی.",
+      "acceptance_criteria": [
+        "تلاش به metadata/private IP یا redirect خارج allowlist رد شود"
+      ],
+      "stage": 2,
+      "test_ids": [
+        "T-SEC-004"
+      ]
+    },
+    {
+      "id": "SEC-005",
+      "title": "محتوا و فایل",
+      "priority": "Must",
+      "description": "sanitize markdown، CSP، upload scan، size/timeout limit، object ACL، لینک امضاشده.",
+      "acceptance_criteria": [
+        "XSS تستی اجرا نشود، فایل نامجاز رد و object مالک دیگر غیرقابل دسترسی"
+      ],
+      "stage": 5,
+      "test_ids": [
+        "T-SEC-005"
+      ]
+    },
+    {
+      "id": "SEC-006",
+      "title": "مجوز Provider",
+      "priority": "Must",
+      "description": "ثبت شواهد شرایط، کاربرد مجاز، license، تاریخ بررسی و feature flag؛ عدم دریافت رمز ثالث یا دور زدن امنیت/سهمیه.",
+      "acceptance_criteria": [
+        "Provider web بدون approval غیرفعال؛ محدودیت upstream رعایت شود و fallback پولی بدون رضایت انجام نشود"
+      ],
+      "stage": 2,
+      "test_ids": [
+        "T-SEC-006"
+      ]
+    },
+    {
+      "id": "DATA-001",
+      "title": "یکپارچگی داده",
+      "priority": "Must",
+      "description": "UTC، constraints، migration نسخه‌دار، transaction، unique idempotency.",
+      "acceptance_criteria": [
+        "تست race و rollback بدون رکورد orphan یا مصرف دوباره"
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-DATA-001"
+      ]
+    },
+    {
+      "id": "OPS-001",
+      "title": "آمادگی عملیات",
+      "priority": "Must",
+      "description": "health/live و ready، metrics، alert، deploy غیر root، staging/prod مجزا و rollback.",
+      "acceptance_criteria": [
+        "خرابی DB در readiness منعکس شود؛ تمرین rollback و restore پیش از انتشار"
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-OPS-001"
+      ]
+    },
+    {
+      "id": "NFR-006",
+      "title": "نصب آسان و قابل تکرار",
+      "priority": "Must",
+      "description": "هدف پیشنهادی staging: حداکثر پنج دقیقه از آغاز اجرای imageهای از قبل دانلودشده تا readiness روی میزبان مرجع؛ زمان pull مستقل ثبت شود؛ نصب دستی وابستگی صفر.",
+      "acceptance_criteria": [
+        "نصب clean و reinstall idempotent، startup health و گزارش خطای پورت/دیسک؛ بدون تغییر غیرمجاز firewall یا root privileged."
+      ],
+      "stage": 1,
+      "test_ids": [
+        "T-NFR-006"
+      ]
+    },
+    {
+      "id": "OPS-002",
+      "title": "پایداری بسته Docker",
+      "priority": "Must",
+      "description": "پین digest، restart policy، volume پایدار، internal network، محدودیت منابع و عدم انتشار DB/Redis؛ secrets پایدار و backup رمزنگاری‌شده.",
+      "acceptance_criteria": [
+        "recreate app و worker بدون حذف داده، قطع DB در readiness، اسکن پورت و backup/restore موفق."
+      ],
+      "stage": 4,
+      "test_ids": [
+        "T-OPS-002"
+      ]
+    }
+  ],
+  "data_entities": [
+    {
+      "name": "users",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "email",
+          "type": "citext",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "password_hash",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": "active"
+        },
+        {
+          "name": "locale",
+          "type": "text",
+          "nullable": false,
+          "default": "fa"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        },
+        {
+          "name": "verified_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "deleted_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE email",
+        "CHECK status in pending/active/suspended/deleted"
+      ],
+      "relationships": [],
+      "retention": "PII؛ حذف یا ناشناس‌سازی پس از دوره مصوب"
+    },
+    {
+      "name": "workspaces",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "owner_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "kind",
+          "type": "text",
+          "nullable": false,
+          "default": "personal"
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": "active"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK owner_id users",
+        "UNIQUE personal owner (partial index)"
+      ],
+      "relationships": [
+        "users 1:N workspaces"
+      ],
+      "retention": "تا حذف مالک طبق سیاست retention"
+    },
+    {
+      "name": "memberships",
+      "fields": [
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "role",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK(workspace_id,user_id)",
+        "FK workspace/users",
+        "CHECK role owner/member/developer"
+      ],
+      "relationships": [
+        "workspaces N:M users"
+      ],
+      "retention": "تا حذف مالک طبق سیاست retention"
+    },
+    {
+      "name": "sessions",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "token_hash",
+          "type": "bytea",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "expires_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "revoked_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE token_hash",
+        "FK user",
+        "INDEX(user_id,expires_at)"
+      ],
+      "relationships": [
+        "users 1:N sessions"
+      ],
+      "retention": "پیشنهاد حذف 30 روز پس از انقضا"
+    },
+    {
+      "name": "identity_challenges",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "purpose",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "token_hash",
+          "type": "bytea",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "expires_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "used_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE token_hash",
+        "FK user",
+        "CHECK purpose verify/reset"
+      ],
+      "relationships": [
+        "users 1:N identity_challenges"
+      ],
+      "retention": "پیشنهاد 7 روز پس از انقضا"
+    },
+    {
+      "name": "mfa_factors",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "kind",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "secret_ref",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "credential_public",
+          "type": "bytea",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "verified_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "revoked_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK user",
+        "CHECK kind totp/webauthn"
+      ],
+      "relationships": [
+        "users 1:N mfa_factors"
+      ],
+      "retention": "تا لغو؛ secret پاک شود"
+    },
+    {
+      "name": "providers",
+      "fields": [
+        {
+          "name": "id",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "display_name",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "manifest_version",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "CHECK status enabled/disabled/research"
+      ],
+      "relationships": [
+        "providers 1:N provider_routes"
+      ],
+      "retention": "تا حذف کاتالوگ"
+    },
+    {
+      "name": "provider_routes",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "provider_id",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "kind",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "approval_status",
+          "type": "text",
+          "nullable": false,
+          "default": "research"
+        },
+        {
+          "name": "approval_ref",
+          "type": "text",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "reviewed_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "enabled",
+          "type": "bool",
+          "nullable": false,
+          "default": "false"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK provider",
+        "UNIQUE(provider_id,kind)",
+        "CHECK enabled implies approval_status=approved"
+      ],
+      "relationships": [
+        "providers 1:N provider_routes"
+      ],
+      "retention": "شواهد مجوز نسخه‌دار"
+    },
+    {
+      "name": "provider_models",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "route_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "upstream_model",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "public_model",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "capabilities",
+          "type": "jsonb",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "enabled",
+          "type": "bool",
+          "nullable": false,
+          "default": "false"
+        },
+        {
+          "name": "pricing_version",
+          "type": "text",
+          "nullable": true,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK route",
+        "UNIQUE(route_id,upstream_model)",
+        "INDEX(public_model,enabled)"
+      ],
+      "relationships": [
+        "routes 1:N models"
+      ],
+      "retention": "تا بازنشستگی"
+    },
+    {
+      "name": "connected_accounts",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "route_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "label",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "default_for_route",
+          "type": "bool",
+          "nullable": false,
+          "default": "false"
+        },
+        {
+          "name": "verified_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "expires_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE(workspace_id,id)",
+        "FK membership(workspace_id,user_id)",
+        "FK route",
+        "partial UNIQUE(workspace_id,user_id,route_id) WHERE default_for_route",
+        "INDEX(workspace_id,user_id,status)"
+      ],
+      "relationships": [
+        "memberships 1:N accounts",
+        "routes 1:N accounts"
+      ],
+      "retention": "تا حذف مالک طبق سیاست retention"
+    },
+    {
+      "name": "vault_secrets",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "account_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "ciphertext",
+          "type": "bytea",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "wrapped_dek",
+          "type": "bytea",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "key_version",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "nonce",
+          "type": "bytea",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        },
+        {
+          "name": "revoked_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK(workspace_id,account_id) accounts",
+        "UNIQUE active secret per account",
+        "nonce unique per key"
+      ],
+      "relationships": [
+        "accounts 1:N vault_secrets"
+      ],
+      "retention": "حذف رمز پس از لغو؛ نسخه قبلی فقط دوره rotation"
+    },
+    {
+      "name": "oauth_flows",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "route_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "state_hash",
+          "type": "bytea",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "verifier_secret_ref",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "expires_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "consumed_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE state_hash",
+        "FK membership/route",
+        "state یکبار مصرف"
+      ],
+      "relationships": [
+        "memberships 1:N oauth_flows"
+      ],
+      "retention": "پاکسازی پس از انقضا؛ verifier در vault موقت"
+    },
+    {
+      "name": "api_keys",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "prefix",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "digest",
+          "type": "bytea",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "scopes",
+          "type": "text[]",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "expires_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "revoked_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "last_used_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE digest",
+        "UNIQUE(workspace_id,id)",
+        "FK membership",
+        "INDEX(workspace_id,user_id)"
+      ],
+      "relationships": [
+        "memberships 1:N api_keys"
+      ],
+      "retention": "digest و متادیتا تا دوره audit؛ مقدار خام هرگز"
+    },
+    {
+      "name": "api_key_rules",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "key_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "model_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "account_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "rpm",
+          "type": "int",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "daily_budget_micros",
+          "type": "bigint",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "max_concurrency",
+          "type": "int",
+          "nullable": true,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK(workspace_id,key_id) api_keys",
+        "FK(workspace_id,account_id) accounts",
+        "FK model",
+        "CHECK nonnegative limits"
+      ],
+      "relationships": [
+        "api_keys 1:N api_key_rules"
+      ],
+      "retention": "تا حذف مالک طبق سیاست retention"
+    },
+    {
+      "name": "conversations",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": "active"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE(workspace_id,id)",
+        "FK membership",
+        "INDEX(workspace_id,user_id,updated_at)"
+      ],
+      "relationships": [
+        "memberships 1:N conversations"
+      ],
+      "retention": "تا حذف مالک طبق سیاست retention"
+    },
+    {
+      "name": "messages",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "conversation_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "seq",
+          "type": "int",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "role",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "content",
+          "type": "jsonb",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "request_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE(workspace_id,id)",
+        "FK(workspace_id,conversation_id) conversations",
+        "UNIQUE(conversation_id,seq)",
+        "CHECK role system/user/assistant/tool"
+      ],
+      "relationships": [
+        "conversations 1:N messages"
+      ],
+      "retention": "تا حذف مالک طبق سیاست retention"
+    },
+    {
+      "name": "attachments",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "object_key",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "mime",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "bytes",
+          "type": "bigint",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "sha256",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE(workspace_id,id)",
+        "UNIQUE object_key",
+        "FK membership",
+        "CHECK bytes>=0"
+      ],
+      "relationships": [
+        "memberships 1:N attachments"
+      ],
+      "retention": "تا حذف مالک طبق سیاست retention"
+    },
+    {
+      "name": "message_attachments",
+      "fields": [
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "message_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "attachment_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK(message_id,attachment_id)",
+        "FK(workspace_id,message_id) messages",
+        "FK(workspace_id,attachment_id) attachments"
+      ],
+      "relationships": [
+        "messages N:M attachments"
+      ],
+      "retention": "تا حذف مالک طبق سیاست retention"
+    },
+    {
+      "name": "requests",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "key_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "account_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "model_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "operation",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "idempotency_key",
+          "type": "text",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "payload_hash",
+          "type": "text",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "started_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        },
+        {
+          "name": "finished_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "error_code",
+          "type": "text",
+          "nullable": true,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE(workspace_id,id)",
+        "FK membership",
+        "FK workspace+key/account",
+        "FK model",
+        "UNIQUE(workspace_id,user_id,operation,idempotency_key) WHERE key not null",
+        "INDEX(workspace_id,started_at)"
+      ],
+      "relationships": [
+        "accounts 1:N requests"
+      ],
+      "retention": "تا حذف مالک طبق سیاست retention"
+    },
+    {
+      "name": "usage_events",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "request_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "input_tokens",
+          "type": "bigint",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "output_tokens",
+          "type": "bigint",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "cost_micros",
+          "type": "bigint",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "currency",
+          "type": "text",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "cost_kind",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "pricing_version",
+          "type": "text",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK(workspace_id,request_id) requests",
+        "UNIQUE request_id",
+        "CHECK cost_kind exact/estimated/unknown",
+        "CHECK counts>=0"
+      ],
+      "relationships": [
+        "requests 1:0..1 usage_events"
+      ],
+      "retention": "پیشنهاد 12 ماه؛ داده مالی واقعی طبق قانون"
+    },
+    {
+      "name": "quota_buckets",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "key_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "scope_ref",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "window_start",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "window_end",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "limit_micros",
+          "type": "bigint",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "reserved_micros",
+          "type": "bigint",
+          "nullable": false,
+          "default": "0"
+        },
+        {
+          "name": "spent_micros",
+          "type": "bigint",
+          "nullable": false,
+          "default": "0"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK workspace+key",
+        "UNIQUE(workspace_id,scope_ref,window_start)",
+        "CHECK counters>=0"
+      ],
+      "relationships": [
+        "workspaces 1:N quota_buckets"
+      ],
+      "retention": "پیشنهاد 90 روز"
+    },
+    {
+      "name": "quota_reservations",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "request_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "bucket_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "amount_micros",
+          "type": "bigint",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "expires_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK workspace+request",
+        "FK bucket با tenant match",
+        "UNIQUE(request_id,bucket_id)"
+      ],
+      "relationships": [
+        "requests 1:N quota_reservations"
+      ],
+      "retention": "همراه ledger و reconciliation"
+    },
+    {
+      "name": "jobs",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "request_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "kind",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "attempt",
+          "type": "int",
+          "nullable": false,
+          "default": "0"
+        },
+        {
+          "name": "lease_until",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "result_ref",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "error_code",
+          "type": "text",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "FK workspace+request",
+        "UNIQUE request_id",
+        "INDEX(status,lease_until)"
+      ],
+      "relationships": [
+        "requests 1:0..1 jobs"
+      ],
+      "retention": "طبق فایل و ledger"
+    },
+    {
+      "name": "audit_events",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "workspace_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "actor_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "action",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "target_type",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "target_id",
+          "type": "text",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "request_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "metadata",
+          "type": "jsonb",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "INDEX(workspace_id,created_at)",
+        "append-only دسترسی اپلیکیشن"
+      ],
+      "relationships": [
+        "actor/tenant nullable برای رخداد سیستم"
+      ],
+      "retention": "پیشنهاد 180 روز، بدون اسرار و متن پیام"
+    },
+    {
+      "name": "gpu_nodes",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "label",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "capabilities",
+          "type": "jsonb",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "certificate_ref",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "last_seen_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "enabled",
+          "type": "bool",
+          "nullable": false,
+          "default": "false"
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE certificate_ref",
+        "INDEX(status,last_seen_at)"
+      ],
+      "relationships": [
+        "nodes 1:N job assignments آینده"
+      ],
+      "retention": "تا لغو نود"
+    },
+    {
+      "name": "canonical_models",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "slug",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "display_name",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "modality",
+          "type": "jsonb",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE slug"
+      ],
+      "relationships": []
+    },
+    {
+      "name": "model_aliases",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "canonical_model_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "alias",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "namespace",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "UNIQUE(namespace,alias)"
+      ],
+      "relationships": [
+        "canonical_model_id → canonical_models.id"
+      ]
+    },
+    {
+      "name": "catalog_observations",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "provider_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "upstream_model_id",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "canonical_model_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "source_ref",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "observed_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "capabilities",
+          "type": "jsonb",
+          "nullable": false,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "INDEX(provider_id,observed_at)",
+        "CHECK status in research_only,verified,stale,rejected"
+      ],
+      "relationships": [
+        "provider_id → providers.id",
+        "canonical_model_id → canonical_models.id"
+      ]
+    },
+    {
+      "name": "provider_reviews",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "provider_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "route_id",
+          "type": "uuid",
+          "nullable": true,
+          "default": null
+        },
+        {
+          "name": "reviewer_id",
+          "type": "uuid",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "evidence_ref",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "decision",
+          "type": "text",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "reviewed_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": null
+        },
+        {
+          "name": "expires_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "default": null
+        }
+      ],
+      "constraints": [
+        "PK id",
+        "INDEX(provider_id,reviewed_at)",
+        "CHECK decision in approved,rejected,pending"
+      ],
+      "relationships": [
+        "provider_id → providers.id",
+        "route_id → provider_routes.id",
+        "reviewer_id → users.id"
+      ]
+    }
+  ],
+  "api_contracts": [
+    {
+      "method": "POST",
+      "path": "/auth/register",
+      "auth": "public",
+      "request": "email,password,locale",
+      "response": "201 user status pending",
+      "errors": [
+        "400",
+        "409",
+        "429"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/auth/verify",
+      "auth": "public",
+      "request": "one-time token",
+      "response": "204",
+      "errors": [
+        "400",
+        "410",
+        "429"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "auth": "public",
+      "request": "email,password; MFA if required",
+      "response": "200 session cookie or MFA challenge",
+      "errors": [
+        "401",
+        "429"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/auth/logout",
+      "auth": "session+CSRF",
+      "request": "current/all",
+      "response": "204",
+      "errors": [
+        "401",
+        "403"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/auth/password/reset/request",
+      "auth": "public",
+      "request": "email",
+      "response": "202 generic",
+      "errors": [
+        "429"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/auth/password/reset/confirm",
+      "auth": "public",
+      "request": "token,new_password",
+      "response": "204",
+      "errors": [
+        "400",
+        "410",
+        "429"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/me",
+      "auth": "session",
+      "request": "—",
+      "response": "user,workspace,roles",
+      "errors": [
+        "401"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/sessions",
+      "auth": "session",
+      "request": "cursor,limit",
+      "response": "sessions[]",
+      "errors": [
+        "401"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/app/v1/sessions/{id}",
+      "auth": "session+CSRF",
+      "request": "—",
+      "response": "204",
+      "errors": [
+        "401",
+        "404"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/providers",
+      "auth": "session",
+      "request": "capability,status",
+      "response": "routes[],models[],eligibility",
+      "errors": [
+        "401"
+      ],
+      "stage": 2,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/connections",
+      "auth": "session",
+      "request": "cursor,limit",
+      "response": "masked metadata[]",
+      "errors": [
+        "401"
+      ],
+      "stage": 2,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/app/v1/connections",
+      "auth": "session+CSRF",
+      "request": "route_id,label,authorized_api_key",
+      "response": "201 masked account status",
+      "errors": [
+        "401",
+        "403",
+        "422",
+        "429"
+      ],
+      "stage": 2,
+      "notes": "secret فقط در body TLS، هرگز در پاسخ"
+    },
+    {
+      "method": "POST",
+      "path": "/app/v1/connections/{id}/verify",
+      "auth": "session+CSRF",
+      "request": "—",
+      "response": "200 status,verified_at",
+      "errors": [
+        "404",
+        "424",
+        "429",
+        "504"
+      ],
+      "stage": 2,
+      "notes": ""
+    },
+    {
+      "method": "PATCH",
+      "path": "/app/v1/connections/{id}",
+      "auth": "session+CSRF",
+      "request": "label,default_for_route",
+      "response": "200 masked metadata",
+      "errors": [
+        "404",
+        "409",
+        "422"
+      ],
+      "stage": 2,
+      "notes": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/app/v1/connections/{id}",
+      "auth": "session+CSRF",
+      "request": "—",
+      "response": "204",
+      "errors": [
+        "404",
+        "409"
+      ],
+      "stage": 2,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/app/v1/oauth/{route}/start",
+      "auth": "session+CSRF",
+      "request": "—",
+      "response": "authorization_url,expires_at",
+      "errors": [
+        "403",
+        "422",
+        "503"
+      ],
+      "stage": 6,
+      "notes": "فقط registered approved OAuth route"
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/oauth/{route}/callback",
+      "auth": "state+session",
+      "request": "code,state",
+      "response": "303 fixed internal redirect",
+      "errors": [
+        "400",
+        "410",
+        "422"
+      ],
+      "stage": 6,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/app/v1/api-keys",
+      "auth": "session+CSRF",
+      "request": "name,scopes,model_ids,account_ids,expiry,limits",
+      "response": "201 key once,metadata",
+      "errors": [
+        "403",
+        "409",
+        "422"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/api-keys",
+      "auth": "session",
+      "request": "cursor,limit",
+      "response": "masked keys[]",
+      "errors": [
+        "401"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/app/v1/api-keys/{id}",
+      "auth": "session+CSRF",
+      "request": "—",
+      "response": "204",
+      "errors": [
+        "404"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/app/v1/api-keys/{id}/rotate",
+      "auth": "session+CSRF",
+      "request": "grace_seconds (default 0)",
+      "response": "201 new key once",
+      "errors": [
+        "404",
+        "409",
+        "422"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/app/v1/conversations",
+      "auth": "session+CSRF",
+      "request": "title",
+      "response": "201 conversation",
+      "errors": [
+        "422"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/conversations",
+      "auth": "session",
+      "request": "cursor,limit",
+      "response": "items,next_cursor",
+      "errors": [
+        "401"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/conversations/{id}/messages",
+      "auth": "session",
+      "request": "cursor,limit",
+      "response": "items,next_cursor",
+      "errors": [
+        "404"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "PATCH",
+      "path": "/app/v1/conversations/{id}",
+      "auth": "session+CSRF",
+      "request": "title,status",
+      "response": "200 metadata",
+      "errors": [
+        "404",
+        "422"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/app/v1/conversations/{id}",
+      "auth": "session+CSRF",
+      "request": "—",
+      "response": "204",
+      "errors": [
+        "404"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/app/v1/conversations/{id}/messages",
+      "auth": "session+CSRF",
+      "request": "content,model,connection_id,stream",
+      "response": "200 message or SSE",
+      "errors": [
+        "404",
+        "409",
+        "422",
+        "429",
+        "503"
+      ],
+      "stage": 3,
+      "notes": "Idempotency-Key; هزینه قبل از dispatch رزرو"
+    },
+    {
+      "method": "POST",
+      "path": "/app/v1/requests/{id}/cancel",
+      "auth": "session+CSRF",
+      "request": "—",
+      "response": "202 cancel requested",
+      "errors": [
+        "404",
+        "409"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/v1/models",
+      "auth": "Bearer hub key (models:read)",
+      "request": "—",
+      "response": "OpenAI-like list",
+      "errors": [
+        "401",
+        "403",
+        "429"
+      ],
+      "stage": 3,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "auth": "Bearer hub key (chat:write)",
+      "request": "model,messages,stream,max_tokens; optional approved parameters",
+      "response": "OpenAI-compatible subset JSON or SSE",
+      "errors": [
+        "400",
+        "401",
+        "403",
+        "409",
+        "413",
+        "422",
+        "424",
+        "429",
+        "502",
+        "503",
+        "504"
+      ],
+      "stage": 3,
+      "notes": "Idempotency-Key for non-stream; repeated stream 409, reconnect app stream separate; X-Request-ID"
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/usage",
+      "auth": "session",
+      "request": "from,to,provider,cursor",
+      "response": "usage rows,totals,cost_kind",
+      "errors": [
+        "422",
+        "429"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/app/v1/usage/export",
+      "auth": "session",
+      "request": "from,to",
+      "response": "CSV or signed export job",
+      "errors": [
+        "422",
+        "429"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/admin/v1/overview",
+      "auth": "admin+MFA",
+      "request": "from,to,provider",
+      "response": "aggregated metrics",
+      "errors": [
+        "401",
+        "403",
+        "422"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/admin/v1/users",
+      "auth": "admin+MFA",
+      "request": "cursor,limit,search",
+      "response": "redacted users[]",
+      "errors": [
+        "401",
+        "403"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "PATCH",
+      "path": "/admin/v1/users/{id}",
+      "auth": "admin+MFA+CSRF",
+      "request": "status,reason",
+      "response": "200 metadata",
+      "errors": [
+        "403",
+        "404",
+        "409"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "PATCH",
+      "path": "/admin/v1/routes/{id}",
+      "auth": "admin+MFA+CSRF",
+      "request": "enabled,approval_ref,reason",
+      "response": "200 route",
+      "errors": [
+        "403",
+        "409",
+        "422"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/admin/v1/audit",
+      "auth": "admin+MFA",
+      "request": "cursor,limit,action",
+      "response": "redacted events[]",
+      "errors": [
+        "403"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/app/v1/data/export",
+      "auth": "session+CSRF",
+      "request": "—",
+      "response": "202 job",
+      "errors": [
+        "429"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/app/v1/me",
+      "auth": "session+CSRF+reauth",
+      "request": "confirmation",
+      "response": "202 deletion",
+      "errors": [
+        "401",
+        "409"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/v1/files",
+      "auth": "Bearer (files:write)",
+      "request": "multipart file",
+      "response": "201 file id/status",
+      "errors": [
+        "413",
+        "415",
+        "422",
+        "429"
+      ],
+      "stage": 5,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/v1/ocr",
+      "auth": "Bearer (ocr:write)",
+      "request": "file_id,language,model",
+      "response": "202 job",
+      "errors": [
+        "404",
+        "422",
+        "429",
+        "503"
+      ],
+      "stage": 5,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/v1/images/generations",
+      "auth": "Bearer (images:write)",
+      "request": "model,prompt,parameters",
+      "response": "202 job (custom async extension)",
+      "errors": [
+        "422",
+        "429",
+        "503"
+      ],
+      "stage": 5,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/{id}",
+      "auth": "Bearer (jobs:read)",
+      "request": "—",
+      "response": "status,result,error",
+      "errors": [
+        "404",
+        "429"
+      ],
+      "stage": 5,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/v1/jobs/{id}/cancel",
+      "auth": "Bearer (jobs:write)",
+      "request": "—",
+      "response": "202",
+      "errors": [
+        "404",
+        "409"
+      ],
+      "stage": 5,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/v1/audio/transcriptions",
+      "auth": "Bearer (audio:write)",
+      "request": "file,model,language",
+      "response": "202 job extension",
+      "errors": [
+        "413",
+        "415",
+        "422",
+        "429"
+      ],
+      "stage": 8,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/v1/audio/speech",
+      "auth": "Bearer (audio:write)",
+      "request": "input,model,voice",
+      "response": "202 job extension",
+      "errors": [
+        "422",
+        "429",
+        "503"
+      ],
+      "stage": 8,
+      "notes": ""
+    },
+    {
+      "method": "POST",
+      "path": "/v1/videos/generations",
+      "auth": "Bearer (video:write)",
+      "request": "model,prompt,file_ids",
+      "response": "202 job extension",
+      "errors": [
+        "422",
+        "429",
+        "503"
+      ],
+      "stage": 8,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/health/live",
+      "auth": "internal",
+      "request": "—",
+      "response": "200",
+      "errors": [
+        "503"
+      ],
+      "stage": 1,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/health/ready",
+      "auth": "internal",
+      "request": "—",
+      "response": "200 readiness",
+      "errors": [
+        "503"
+      ],
+      "stage": 4,
+      "notes": ""
+    },
+    {
+      "method": "GET",
+      "path": "/admin/catalog/observations",
+      "auth": "admin RBAC; CSRF for writes",
+      "request": "cursor,provider,status",
+      "response": "200 paginated observations",
+      "errors": [
+        "401",
+        "403",
+        "409",
+        "422",
+        "429"
+      ],
+      "stage": 4,
+      "notes": "audit; no plaintext credential"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/catalog/discovery",
+      "auth": "admin RBAC; CSRF for writes",
+      "request": "provider_id",
+      "response": "202 job",
+      "errors": [
+        "401",
+        "403",
+        "409",
+        "422",
+        "429"
+      ],
+      "stage": 4,
+      "notes": "audit; no plaintext credential"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/providers/{id}/reviews",
+      "auth": "admin RBAC; CSRF for writes",
+      "request": "route_id,evidence_ref,decision,expiry",
+      "response": "201 review",
+      "errors": [
+        "401",
+        "403",
+        "409",
+        "422",
+        "429"
+      ],
+      "stage": 4,
+      "notes": "audit; no plaintext credential"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/providers/{id}/disable",
+      "auth": "admin RBAC; CSRF for writes",
+      "request": "reason",
+      "response": "204 disabled",
+      "errors": [
+        "401",
+        "403",
+        "409",
+        "422",
+        "429"
+      ],
+      "stage": 4,
+      "notes": "audit; no plaintext credential"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/routing/health",
+      "auth": "admin RBAC; CSRF for writes",
+      "request": "provider,cursor",
+      "response": "200 health metadata",
+      "errors": [
+        "401",
+        "403",
+        "409",
+        "422",
+        "429"
+      ],
+      "stage": 4,
+      "notes": "audit; no plaintext credential"
+    }
+  ],
+  "architecture": {
+    "style": "modular-monolith-single-compose-project-with-shared-app-image",
+    "rationale": "مالکیت واحد هویت، سیاست، داده و رابط؛ استفاده مجدد از کتابخانه‌های بالغ به جای ساخت مجدد؛ استقرار یک فرمان و یک پورت عمومی، خدمات داخلی ایزوله؛ بدون الزام نصب دستی وابستگی.",
+    "modules": [
+      {
+        "name": "identity",
+        "responsibility": "کاربر، نشست، MFA، workspace و policy"
+      },
+      {
+        "name": "connections",
+        "responsibility": "چرخه اتصال و رضایت، account lifecycle"
+      },
+      {
+        "name": "vault",
+        "responsibility": "envelope encryption، secret reference و rotation"
+      },
+      {
+        "name": "providers",
+        "responsibility": "manifest، capability registry، adapters و contract tests"
+      },
+      {
+        "name": "routing",
+        "responsibility": "انتخاب route و account، policy و بودجه"
+      },
+      {
+        "name": "gateway",
+        "responsibility": "OpenAI-compatible protocol، SSE، normalization"
+      },
+      {
+        "name": "conversations",
+        "responsibility": "گفتگو، پیام، فایل، cancellation"
+      },
+      {
+        "name": "usage",
+        "responsibility": "ledger، quota reservation و reconciliation"
+      },
+      {
+        "name": "jobs",
+        "responsibility": "صف پایدار، lease، retry و cancel"
+      },
+      {
+        "name": "admin",
+        "responsibility": "RBAC، health، metrics و configuration"
+      },
+      {
+        "name": "observability",
+        "responsibility": "audit، tracing و redaction"
+      },
+      {
+        "name": "gpu_agent",
+        "responsibility": "فاز بعد: node خصوصی و allowlisted workflows"
+      },
+      {
+        "name": "catalog",
+        "responsibility": "مدل canonical، alias، provenance، کشف و بازبینی مدل"
+      },
+      {
+        "name": "resilience",
+        "responsibility": "circuit breaker، timeout، backpressure و health"
+      },
+      {
+        "name": "protocol",
+        "responsibility": "رویداد استاندارد، OpenAI-compatible serialization"
+      },
+      {
+        "name": "research",
+        "responsibility": "بانک کاندیداهای غیر اجرایی، شواهد و گیت مجوز"
+      },
+      {
+        "name": "integration",
+        "responsibility": "wrapperهای LiteLLM/SDK مستقیم، dependency lock، عدم انتقال global credential و contract tests"
+      },
+      {
+        "name": "installer",
+        "responsibility": "preflight، تولید اسرار، migration، health، wizard، upgrade/rollback/backup و diagnostics"
+      }
+    ],
+    "adrs": [
+      {
+        "id": "ADR-001",
+        "title": "Modular monolith + worker",
+        "decision": "پیچیدگی کمتر و transaction واحد؛ گزینه microservices پس از اثبات bottleneck؛ worker فقط عملیات طولانی."
+      },
+      {
+        "id": "ADR-002",
+        "title": "PostgreSQL + SQLAlchemy Async + Alembic",
+        "decision": "FK مرکب، transaction، RLS و locking؛ SQLite فقط نمونه محلی قبلی؛ Redis فقط rate/cache/queue، نه ledger."
+      },
+      {
+        "id": "ADR-003",
+        "title": "React/Vite + TypeScript strict",
+        "decision": "SPA جدا، Tailwind و shadcn/ui + primitive accessible، TanStack Query/Table، Recharts، Lucide و GSAP؛ گزینه Next.js فقط اگر SSR لازم شود."
+      },
+      {
+        "id": "ADR-004",
+        "title": "Provider ports/adapters",
+        "decision": "قرارداد اختصاصی Provider؛ LiteLLM SDK برای API رسمی به صورت in-process، HTTPX و SDK مستقیم برای قابلیت‌های خاص؛ G4F ممنوع، Portkey گزینه جایگزین بعد از benchmark، نه مسیر دوبل."
+      },
+      {
+        "id": "ADR-005",
+        "title": "کلید Hub opaque و نشست مستقل",
+        "decision": "ابطال فوری و scope؛ JWT بلندعمر در مرورگر رد می‌شود. Vault upstream مستقل از کلید Hub."
+      },
+      {
+        "id": "ADR-006",
+        "title": "Web route opt-in and gated",
+        "decision": "اولویت تحقیق وب حفظ می‌شود؛ نبود مجوز یا تست مسیر را غیرفعال می‌کند؛ رسمی/آزاد با رضایت جایگزین."
+      },
+      {
+        "id": "ADR-007",
+        "title": "Gateway عمومی + GPU node خصوصی",
+        "decision": "اتصال outbound با mTLS/VPN خصوصی، هیچ port inference عمومی؛ محدودیت VRAM و job queue."
+      },
+      {
+        "id": "ADR-008",
+        "title": "SSE برای متن، jobs برای رسانه",
+        "decision": "WebSocket فقط نیاز دوطرفه واقعی؛ retry جریان پس از اولین chunk ممنوع؛ کاهش هزینه و پیچیدگی."
+      },
+      {
+        "id": "ADR-009",
+        "title": "Monorepo and independent core",
+        "decision": "یک Monorepo و یک release؛ استفاده از کتابخانه و اجزای دارای مجوز مجاز، یک image مشترک برنامه و worker، یک Compose project؛ هیچ نصب دستی پروژه ثالث."
+      },
+      {
+        "id": "ADR-010",
+        "title": "Canonical catalog and discovery",
+        "decision": "تفکیک model identity، provider route و alias؛ provenance و تاریخ اعتبار؛ کشف مجاز، قرنطینه رکوردهای پژوهشی."
+      },
+      {
+        "id": "ADR-011",
+        "title": "Deterministic routing",
+        "decision": "فیلتر مالکیت، scope، قابلیت، مجوز، بودجه، سلامت؛ سپس امتیازدهی شفاف. هیچ fallback پولی یا ارسال داده به سرویس دیگر بدون رضایت."
+      },
+      {
+        "id": "ADR-012",
+        "title": "One-command Compose distribution",
+        "decision": "React با multi-stage build در image برنامه، FastAPI سرویس UI/API، PostgreSQL و Redis داخلی با volume؛ worker همان image؛ نصب تک‌دستوری، بدون Python/Node میزبان. گزینه all-in-one container شامل DB رد می‌شود به دلیل بازیابی و نگهداری."
+      },
+      {
+        "id": "ADR-013",
+        "title": "One authority per concern",
+        "decision": "Hub مالک هویت، کلید، quota، ledger و routing policy؛ LiteLLM فقط transport/normalization؛ Portkey جایگزین اختیاری نه fallback دوم؛ Langfuse فقط telemetry؛ هیچ سیستم مدیریت حساب یا داده موازی."
+      },
+      {
+        "id": "ADR-014",
+        "title": "Selective reuse and license gate",
+        "decision": "LibreChat برای اجزای مجاز؛ Open WebUI، LobeHub و Dify به علت شروط اضافی فقط پس از بررسی دقیق مجوز و مجوز تجاری در صورت لزوم؛ هیچ کپی یا rebrand بدون اجازه؛ fallback توسعه مستقل یا کتابخانه permissive."
+      },
+      {
+        "id": "ADR-015",
+        "title": "Optional capability profiles",
+        "decision": "base کم‌حجم بدون inference و observability سنگین؛ media/observability اختیاری با همان Compose و نسخه انتشار؛ GPU روی میزبان دارای RTX4090 با همان بسته و ارتباط خصوصی. عدم دسترسی profile نباید core را از کار بیندازد."
+      }
+    ]
+  },
+  "security": {
+    "threats": [
+      {
+        "id": "TH-01",
+        "threat": "نشت کلید upstream یا Hub",
+        "mitigation": "SEC-002؛ جداسازی vault، redaction، rotation و least privilege"
+      },
+      {
+        "id": "TH-02",
+        "threat": "IDOR و نشت tenant",
+        "mitigation": "SEC-003؛ FK مرکب، policy، RLS و تست منفی"
+      },
+      {
+        "id": "TH-03",
+        "threat": "ربایش نشست، CSRF، brute-force",
+        "mitigation": "SEC-001؛ cookie امن، MFA، rate limit، challenge یک‌بارمصرف"
+      },
+      {
+        "id": "TH-04",
+        "threat": "SSRF/redirect و خروج secret",
+        "mitigation": "SEC-004؛ host allowlist ثابت، TLS، no arbitrary URL، egress filter"
+      },
+      {
+        "id": "TH-05",
+        "threat": "XSS و فایل مخرب",
+        "mitigation": "SEC-005؛ CSP، sanitize، upload quarantine، signed URL"
+      },
+      {
+        "id": "TH-06",
+        "threat": "سوءمصرف سهمیه و هزینه",
+        "mitigation": "FR-014؛ reservation اتمیک، RPM، concurrency و سقف سخت"
+      },
+      {
+        "id": "TH-07",
+        "threat": "شکستن مجوز یا تغییر سرویس وب",
+        "mitigation": "SEC-006؛ kill switch، review و عدم bypass؛ عدم اشتراک حساب"
+      },
+      {
+        "id": "TH-08",
+        "threat": "نشت prompt در لاگ و telemetry",
+        "mitigation": "FR-017؛ عدم ثبت محتوا به پیش‌فرض، redaction، audit"
+      },
+      {
+        "id": "TH-09",
+        "threat": "workflow مخرب و دسترسی GPU به فایل",
+        "mitigation": "FR-024؛ workflow allowlist، sandbox، no custom arbitrary nodes، محدودسازی شبکه"
+      }
+    ],
+    "controls": [
+      {
+        "id": "SEC-001",
+        "title": "هویت و نشست",
+        "priority": "Must",
+        "description": "Argon2id، MFA مدیر، CSRF، rate limit، rotation و session revocation.",
+        "acceptance_criteria": [
+          "تست brute force محدود، CSRF مردود و نقش مدیر بدون MFA غیرقابل استفاده"
+        ],
+        "stage": 1,
+        "test_ids": [
+          "T-SEC-001"
+        ]
+      },
+      {
+        "id": "SEC-002",
+        "title": "Vault و کلیدها",
+        "priority": "Must",
+        "description": "کلیدهای upstream رمزنگاری envelope با DEK و KEK خارج DB؛ HMAC کلید Hub با pepper جدا؛ log redaction.",
+        "acceptance_criteria": [
+          "اسکن dump/log/browser storage فاقد plaintext، تست rotation بدون از دست رفتن اتصال و لغو کلید"
+        ],
+        "stage": 3,
+        "test_ids": [
+          "T-SEC-002"
+        ]
+      },
+      {
+        "id": "SEC-003",
+        "title": "Tenant isolation",
+        "priority": "Must",
+        "description": "مالکیت در query و FK مرکب؛ RLS دفاع ثانویه روی جداول tenant-owned.",
+        "acceptance_criteria": [
+          "تست خواندن/نوشتن/export/stream با ID tenant دیگر شکست بخورد"
+        ],
+        "stage": 1,
+        "test_ids": [
+          "T-SEC-003"
+        ]
+      },
+      {
+        "id": "SEC-004",
+        "title": "شبکه و SSRF",
+        "priority": "Must",
+        "description": "مقصدهای ثابت allowlist، TLS verify، منع redirect نامجاز و user-supplied endpoint؛ local node شبکه خصوصی.",
+        "acceptance_criteria": [
+          "تلاش به metadata/private IP یا redirect خارج allowlist رد شود"
+        ],
+        "stage": 2,
+        "test_ids": [
+          "T-SEC-004"
+        ]
+      },
+      {
+        "id": "SEC-005",
+        "title": "محتوا و فایل",
+        "priority": "Must",
+        "description": "sanitize markdown، CSP، upload scan، size/timeout limit، object ACL، لینک امضاشده.",
+        "acceptance_criteria": [
+          "XSS تستی اجرا نشود، فایل نامجاز رد و object مالک دیگر غیرقابل دسترسی"
+        ],
+        "stage": 5,
+        "test_ids": [
+          "T-SEC-005"
+        ]
+      },
+      {
+        "id": "SEC-006",
+        "title": "مجوز Provider",
+        "priority": "Must",
+        "description": "ثبت شواهد شرایط، کاربرد مجاز، license، تاریخ بررسی و feature flag؛ عدم دریافت رمز ثالث یا دور زدن امنیت/سهمیه.",
+        "acceptance_criteria": [
+          "Provider web بدون approval غیرفعال؛ محدودیت upstream رعایت شود و fallback پولی بدون رضایت انجام نشود"
+        ],
+        "stage": 2,
+        "test_ids": [
+          "T-SEC-006"
+        ]
+      }
+    ],
+    "data_classification": "Public: کاتالوگ عمومی؛ Internal: metrics؛ Confidential: PII/prompt/files؛ Secret: credentials/keys/KEK"
+  },
+  "engineering": {
+    "code_quality": [
+      "Python typing + Ruff + mypy/pyright؛ TypeScript strict + ESLint/Prettier + runtime Zod",
+      "Ports/adapters، domain بدون وابستگی به HTTP/DB، service layer، DTO، dependency injection، no dead code",
+      "lockfile، pinned deps، Renovate/Dependabot و review license/SBOM",
+      "CI منع G4F مستقیم/transitive؛ SBOM، license gate، dependency scan و attribution برای تمام اجزای ادغام‌شده."
+    ],
+    "testing": [
+      "pytest + async tests + HTTPX MockTransport + PostgreSQL/Redis integration",
+      "Vitest + React Testing Library + Playwright + axe",
+      "Contract suite per adapter + live opt-in smoke; load k6; security/restore drills",
+      "clean install Linux/Windows، idempotency، upgrade/rollback، profiles و عدم نشت credential بین tenantها در SDK."
+    ],
+    "ci_cd": [
+      "format/lint → typecheck → unit → integration/contract → frontend build/E2E → dependency/SAST/container scan → staging → approved prod release"
+    ]
+  },
+  "deployment": {
+    "server": null,
+    "domain": null,
+    "base_path": null,
+    "environment": "staging",
+    "notes": [
+      "یک Compose project: app (React build + FastAPI + LiteLLM SDK)، worker از همان image، PostgreSQL، Redis. فقط app یا reverse proxy موجود پورت عمومی؛ volumes پایدار؛ optional profiles.",
+      "Windows PowerShell برای dev و Linux برای staging/prod؛ secrets خارج Git.",
+      "GPU node خصوصی روی RTX4090؛ عدم انتشار مستقیم Ollama/ComfyUI.",
+      "مسیر control پیشنهادی projects/ai-hub-gateway/؛ هیچ فایل به GitHub ارسال نشده.",
+      "تحویل install.sh/install.ps1، compose.yml، .env.example بدون secret، healthcheck، update/backup/restore/rollback و uninstall بدون حذف داده پیش‌فرض. فرمان نصب نهایی بعد از تولید و تست بسته قابل اجرا خواهد بود.",
+      "پروفایل GPU فقط روی میزبان RTX4090؛ اگر GPU جدا از VPS باشد اجرای همان بسته در میزبان دوم ضروری است."
+    ]
+  },
+  "risks": [
+    {
+      "id": "R-01",
+      "severity": "High",
+      "description": "مجوز اتصال وب و بازعرضه API احراز نشده",
+      "mitigation": "مسیر پژوهشی غیرفعال؛ پذیرش MVP با رسمی مجاز؛ عدم وعده سهمیه وب",
+      "owner": "Product/Compliance"
+    },
+    {
+      "id": "R-02",
+      "severity": "High",
+      "description": "تغییر ناگهانی API خصوصی/کلاینت غیررسمی",
+      "mitigation": "Adapter مستقل، feature flag، contract tests و kill switch",
+      "owner": "Backend"
+    },
+    {
+      "id": "R-03",
+      "severity": "High",
+      "description": "هزینه واقعی و مصرف نامعلوم در بعضی routeها",
+      "mitigation": "برچسب unknown، quota درخواست، سقف هزینه و رضایت fallback",
+      "owner": "Product/Backend"
+    },
+    {
+      "id": "R-04",
+      "severity": "High",
+      "description": "نشت credential یا cross-tenant",
+      "mitigation": "Vault، RLS، redaction، pentest مجاز و rotation",
+      "owner": "Security"
+    },
+    {
+      "id": "R-05",
+      "severity": "Medium",
+      "description": "تراکم VRAM و خاموش بودن سیستم 4090",
+      "mitigation": "صف، health، slot واحد اولیه، timeout و مدل سبک؛ عدم fallback پنهان",
+      "owner": "Ops"
+    },
+    {
+      "id": "R-06",
+      "severity": "Medium",
+      "description": "پیچیدگی GSAP و افت کارایی RTL",
+      "mitigation": "motion tokens، useGSAP cleanup، reduced motion و performance budget",
+      "owner": "Frontend"
+    },
+    {
+      "id": "R-07",
+      "severity": "Medium",
+      "description": "مجوز کتابخانه، مدل و workflow برای تجارت",
+      "mitigation": "SBOM و review مجوز هر release؛ مدل وزن‌دار جدا از مجوز کد",
+      "owner": "Compliance"
+    },
+    {
+      "id": "R-08",
+      "severity": "Medium",
+      "description": "مهاجرت Stage1 و عدم دسترسی کلید قدیم",
+      "mitigation": "backup، import idempotent متادیتا، اتصال مجدد؛ عدم کپی secret plaintext",
+      "owner": "Backend"
+    },
+    {
+      "id": "R-09",
+      "severity": "Medium",
+      "description": "محدودیت منطقه‌ای/دسترسی provider",
+      "mitigation": "نمایش availability، اتصال مجاز و عدم دور زدن محدودیت جغرافیایی",
+      "owner": "Product"
+    },
+    {
+      "id": "R-10",
+      "severity": "High",
+      "description": "خطای تطبیق alias یا مدل و ادعای غلط قابلیت",
+      "mitigation": "canonical ID، snapshot، گیت تایید و contract test",
+      "owner": "Backend"
+    },
+    {
+      "id": "R-11",
+      "severity": "High",
+      "description": "مجوز rebrand/چندمستاجری/اثر مشتق در Open WebUI، LobeHub و Dify",
+      "mitigation": "ثبت نسخه و license؛ مجوز مناسب یا جایگزین مستقل؛ خارج از نصب پایه",
+      "owner": "Compliance"
+    },
+    {
+      "id": "R-12",
+      "severity": "High",
+      "description": "مسیریابی/مصرف دوبل و نشت credential در SDK یا چند Gateway",
+      "mitigation": "Hub مالک policy/ledger؛ LiteLLM in-process، Portkey جایگزین فقط پس از تست؛ بدون global credential",
+      "owner": "Backend"
+    },
+    {
+      "id": "R-13",
+      "severity": "Medium",
+      "description": "تورم Docker و ناسازگاری dependency/مصرف RAM",
+      "mitigation": "multi-stage build، profile اختیاری، قفل نسخه، نصب تمیز و بودجه منابع؛ Langfuse کامل اجباری نیست",
+      "owner": "Ops"
+    }
+  ],
+  "definition_of_done": [
+    "هر Must مرحله با test ID و شواهد اجرا شده، نه صرفاً فایل موجود.",
+    "lint/typecheck/unit/integration/contract/E2E/build/scan موفق؛ تست زنده فقط با حساب مجاز.",
+    "هیچ secret/PII واقعی در Git/log/artifacts؛ review امنیت و license.",
+    "مهاجرت و rollback/restore در staging؛ health و alert و runbook.",
+    "رابط RTL/LTR responsive، reduced motion، دسترس‌پذیری و screenshot review.",
+    "مستندات OpenAPI، README، changelog، release tag و PR؛ محدودیت‌های باقی‌مانده ثبت شود.",
+    "Web route فقط پس از مجوز معتبر، تست و تأیید مستقل؛ بدون مدرک، disabled.",
+    "SBOM فاقد G4F؛ review مجوز و notices؛ تست نصب پاک، ارتقا و rollback، قرارداد Adapter و gate فعال‌سازی."
+  ],
+  "stages": [
+    {
+      "number": 1,
+      "title": "هسته هویت و زیرساخت",
+      "deliverable": "PostgreSQL، migration، workspace، ثبت‌نام و امنیت پایه؛ بسته نصب یک‌مرحله‌ای، wizard، بررسی مجوز و lockfile",
+      "requirements": [
+        "FR-001",
+        "FR-002",
+        "FR-003",
+        "SEC-001",
+        "SEC-003",
+        "DATA-001",
+        "FR-029",
+        "FR-038",
+        "FR-040",
+        "FR-043",
+        "NFR-006"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "دو Provider اولیه",
+      "deliverable": "Registry، دو Adapter رسمی قابل آزمون، گزارش امکان Web route و gate، اتصال و vault؛ LiteLLM SDK in-process، contract و تست جداسازی",
+      "requirements": [
+        "FR-004",
+        "FR-005",
+        "FR-006",
+        "FR-007",
+        "FR-008",
+        "FR-009",
+        "SEC-004",
+        "SEC-006",
+        "FR-030",
+        "FR-031",
+        "FR-032",
+        "FR-039"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "چت و API محصول",
+      "deliverable": "React shell، SSE، API keys scoped، quota، history و SDK contract",
+      "requirements": [
+        "FR-010",
+        "FR-011",
+        "FR-012",
+        "FR-013",
+        "FR-014",
+        "FR-015",
+        "NFR-002",
+        "SEC-002",
+        "FR-033",
+        "FR-034",
+        "FR-035"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "مدیریت و Production readiness",
+      "deliverable": "داشبورد، audit، export/delete، monitoring، load/security/restore؛ پایلوت؛ backup/update/rollback، tracing داخلی",
+      "requirements": [
+        "FR-016",
+        "FR-017",
+        "FR-026",
+        "NFR-001",
+        "NFR-003",
+        "NFR-004",
+        "NFR-005",
+        "OPS-001",
+        "FR-036",
+        "FR-041",
+        "FR-044",
+        "OPS-002"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "چندرسانه‌ای و فایل",
+      "deliverable": "jobs، vision/OCR، تصویر و object storage؛ profile رسانه اختیاری",
+      "requirements": [
+        "FR-018",
+        "FR-019",
+        "FR-020",
+        "FR-023",
+        "SEC-005",
+        "FR-042"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "گسترش Providerها و APIهای رسمی",
+      "deliverable": "Backlog تحقیقاتی، افزودن مستقل مسیرهای وب مجاز؛ OpenRouter نخستین API رسمی جدید سپس OpenAI و سایرین",
+      "requirements": [
+        "FR-021",
+        "FR-022",
+        "FR-037"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "GPU محلی RTX4090",
+      "deliverable": "Ollama، ComfyUI، node خصوصی و queue",
+      "requirements": [
+        "FR-024"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "صوت/ویدئو و توسعه تجاری",
+      "deliverable": "ASR/TTS، video، compare، پلن و پرداخت پس از تصمیم؛ Workflow و اجزای UI مجاز",
+      "requirements": [
+        "FR-025",
+        "FR-027",
+        "FR-028",
+        "FR-045"
+      ]
+    }
+  ],
+  "proposal_version": "4.0",
+  "integration_catalog": [
+    {
+      "name": "LiteLLM",
+      "repo": "https://github.com/BerriAI/litellm",
+      "branch": "main",
+      "mode": "base / SDK Python",
+      "gate": "منتخب برای مسیر رسمی؛ بررسی مجوز بخش استفاده‌شده و pin",
+      "evidence": "https://www.litellm.ai/about",
+      "verified": "GitHub repository metadata; no build or license approval"
+    },
+    {
+      "name": "Portkey",
+      "repo": "https://github.com/Portkey-AI/gateway",
+      "branch": "main",
+      "mode": "optional / alternative",
+      "gate": "MIT در فایل بررسی‌شده؛ نه Gateway دوم اجباری",
+      "evidence": "https://github.com/Portkey-AI/gateway/blob/main/LICENSE",
+      "verified": "GitHub repository metadata; no build or license approval"
+    },
+    {
+      "name": "LibreChat",
+      "repo": "https://github.com/LibreChat-AI/LibreChat",
+      "branch": "main",
+      "mode": "selective components",
+      "gate": "بررسی license فایل/نسخه، وابستگی و attribution",
+      "evidence": "https://github.com/LibreChat-AI/LibreChat",
+      "verified": "GitHub repository metadata; no build or license approval"
+    },
+    {
+      "name": "Open WebUI",
+      "repo": "https://github.com/open-webui/open-webui",
+      "branch": "main",
+      "mode": "conditional components",
+      "gate": "محدودیت branding؛ بررسی قبل از ادغام",
+      "evidence": "https://github.com/open-webui/docs/blob/main/docs/license.mdx",
+      "verified": "GitHub repository metadata; no build or license approval"
+    },
+    {
+      "name": "LobeHub",
+      "repo": "https://github.com/lobehub/lobehub",
+      "branch": "canary",
+      "mode": "conditional components",
+      "gate": "مجوز تجاری برای برخی آثار مشتق؛ پیش‌فرض مرجع",
+      "evidence": "https://github.com/lobehub/lobehub/blob/canary/LICENSE",
+      "verified": "GitHub repository metadata; no build or license approval"
+    },
+    {
+      "name": "Dify",
+      "repo": "https://github.com/langgenius/dify",
+      "branch": "main",
+      "mode": "conditional future workflow",
+      "gate": "شروط اضافی چندمستاجری؛ نیازمند بررسی/مجوز مناسب",
+      "evidence": "https://github.com/langgenius/dify",
+      "verified": "GitHub repository metadata; no build or license approval"
+    },
+    {
+      "name": "Langfuse",
+      "repo": "https://github.com/langfuse/langfuse",
+      "branch": "main",
+      "mode": "optional telemetry",
+      "gate": "SDK انتخابی؛ self-host کامل نیازمند سرویس‌های بیشتر؛ پیش‌فرض خاموش",
+      "evidence": "https://langfuse.com/self-hosting",
+      "verified": "GitHub repository metadata; no build or license approval"
+    },
+    {
+      "name": "Gemini-API",
+      "repo": "https://github.com/HanaokaYuzu/Gemini-API",
+      "branch": "master",
+      "mode": "gated research adapter",
+      "gate": "مجوز اتصال وب و بازعرضه و امنیت هنوز تأیید نشده",
+      "evidence": "https://github.com/HanaokaYuzu/Gemini-API",
+      "verified": "GitHub repository metadata; no build or license approval"
+    },
+    {
+      "name": "aiodeepseek",
+      "repo": "https://github.com/boykopovar/aiodeepseek",
+      "branch": "main",
+      "mode": "gated research adapter",
+      "gate": "مجوز اتصال وب و بازعرضه و امنیت هنوز تأیید نشده",
+      "evidence": "https://github.com/boykopovar/aiodeepseek",
+      "verified": "GitHub repository metadata; no build or license approval"
+    }
+  ]
+}

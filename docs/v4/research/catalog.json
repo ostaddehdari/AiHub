@@ -1,0 +1,1956 @@
+{
+  "source": "G4F public source snapshots (not a pinned commit)",
+  "complete_registry_names": true,
+  "complete_model_catalog": false,
+  "live_verified": false,
+  "providers": [
+    {
+      "provider": "Antigravity",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "AgentTools",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Airforce",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "BingCreateImages",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "BraveSearch",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "BlackForestLabs_Flux1Dev",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "BlackForestLabs_Flux1KontextDev",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "BlackboxPro",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "CachedSearch",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Cerebras",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Claude",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Cloudflare",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "CohereForAI_C4AI_Command",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Copilot",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "CopilotApp",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 2,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "DeepInfra",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "DeepSeek",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 3,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "initial"
+    },
+    {
+      "provider": "EdgeTTS",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "ElevenLabs",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "G4FSpace",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "GLM",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Gemini",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 34,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "initial"
+    },
+    {
+      "provider": "GeminiCLI",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 3,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "GeminiPro",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 2,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "GithubCopilot",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "GoogleAiMode",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "GoogleSearch",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Grok",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 3,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Groq",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 2,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "HailuoAI",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "HuggingChat",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 3,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "HuggingFace",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "HuggingFaceMedia",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 3,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "HuggingSpace",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 4,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Arena",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Local",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "MarkItDown",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "MetaAI",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "MetaAIAccount",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "MicrosoftDesigner",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Nvidia",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "RelayRouter",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "KiloCode",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "LLM7",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Ollama",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 2,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "OmniRoute",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "PiFreeflow",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "OpenaiAccount",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 4,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "OpenAIFM",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "OpenRouterFree",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "ChatGPT",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 9,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "OperaAria",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Perplexity",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Pi",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Pollinations",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 5,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "PollinationsAudio",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "PollinationsImage",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 4,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Puter",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Qwen",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "QwenCode",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "SearXNG",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "StabilityAI_SD35Large",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "TeachAnything",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "WhiteRabbitNeo",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "You",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "YouTube",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Yqcloud",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "gTTS",
+      "registry_group": "core",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "APIRoute",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "OpenaiTemplate",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "OrcaRouter",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "AIBadgr",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Anthropic",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "GigaChat",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "GithubCopilotAPI",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "CheaperInference",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "MiniMax",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "OpenaiAPI",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Cohere",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "OpenRouter",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "PerplexityApi",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "PhindAi",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Replicate",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "ThebApi",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Together",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 30,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "xAI",
+      "registry_group": "extra",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "model_rows": 0,
+      "model_status": "not_extracted",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "ChatGPTLightweight",
+      "registry_group": "routing_reference_only",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "model_rows": 1,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "PuterJS",
+      "registry_group": "routing_reference_only",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "model_rows": 5,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    },
+    {
+      "provider": "Surfsense",
+      "registry_group": "routing_reference_only",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "model_rows": 2,
+      "model_status": "partial_static",
+      "implementation_status": "research_only",
+      "enabled": false,
+      "priority": "later"
+    }
+  ],
+  "model_observations": [
+    {
+      "provider": "AgentTools",
+      "model": "agent-tools",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "CopilotApp",
+      "model": "gpt-4",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Yqcloud",
+      "model": "gpt-4",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPT",
+      "model": "gpt-4",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "CopilotApp",
+      "model": "gpt-4o",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPT",
+      "model": "gpt-4o",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPT",
+      "model": "gpt-4o-mini",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPTLightweight",
+      "model": "gpt-4o-mini",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Surfsense",
+      "model": "gpt-4o-mini",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "OpenAIFM",
+      "model": "gpt-4o-mini-tts",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "OpenaiAccount",
+      "model": "o1",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "OpenaiAccount",
+      "model": "o1-mini",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPT",
+      "model": "o3-mini",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "OpenaiAccount",
+      "model": "o3-mini-high",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPT",
+      "model": "o4-mini",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Surfsense",
+      "model": "o4-mini",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPT",
+      "model": "o4-mini-high",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPT",
+      "model": "gpt-4.1",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPT",
+      "model": "gpt-4.1-mini",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Pollinations",
+      "model": "gpt-4.1-nano",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "ChatGPT",
+      "model": "gpt-4.5",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "gpt-oss-120b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "OpenRouter",
+      "model": "gpt-oss-120b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Groq",
+      "model": "gpt-oss-120b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "OpenaiAccount",
+      "model": "dall-e-3",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "MicrosoftDesigner",
+      "model": "dall-e-3",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "BingCreateImages",
+      "model": "dall-e-3",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "PollinationsImage",
+      "model": "gpt-image",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "MetaAI",
+      "model": "meta-ai",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-2-70b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-3-8b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-3-70b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-3.1-8b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-3.1-70b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-3.1-405b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-3.2-3b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-3.2-90b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Pollinations",
+      "model": "llama-4-scout",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-4-scout",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "llama-4-maverick",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "mistral-7b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "mixtral-8x7b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "mistral-small-24b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Pollinations",
+      "model": "mistral-small-3.1-24b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "hermes-2-dpo",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-2.5-flash",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "GeminiPro",
+      "model": "gemini-2.5-flash",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "GeminiCLI",
+      "model": "gemini-2.5-flash",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-2.5-pro",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "GeminiPro",
+      "model": "gemini-2.5-pro",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "GeminiCLI",
+      "model": "gemini-2.5-pro",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "GeminiCLI",
+      "model": "gemini-3-pro-preview",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.1-pro",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.1-flash-lite",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.6-flash",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.7-flash",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.8-flash",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.8-pro",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-lite",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-thinking",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-auto",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-thinking-lite",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-flash-lite",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingSpace",
+      "model": "command-r7b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingSpace",
+      "model": "command-a",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "qwen-2.5-coder-32b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingChat",
+      "model": "qwen-2.5-coder-32b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "qwen-2.5-vl-72b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "qwen-3-235b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "qwen-3-32b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "qwq-32b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingChat",
+      "model": "qwq-32b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "deepseek-v3",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Pollinations",
+      "model": "deepseek-r1",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "deepseek-r1",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "deepseek-r1-distill-llama-70b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "deepseek-r1-distill-qwen-1.5b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "deepseek-r1-distill-qwen-14b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Grok",
+      "model": "grok-2",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Grok",
+      "model": "grok-3",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Grok",
+      "model": "grok-3-r1",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Groq",
+      "model": "kimi-k2",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "PuterJS",
+      "model": "sonar",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "PuterJS",
+      "model": "sonar-pro",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "PuterJS",
+      "model": "sonar-reasoning",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "PuterJS",
+      "model": "sonar-reasoning-pro",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "r1-1776",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "PuterJS",
+      "model": "r1-1776",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Perplexity",
+      "model": "r1-1776",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "nemotron-70b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingChat",
+      "model": "nemotron-70b",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "OperaAria",
+      "model": "aria",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingFaceMedia",
+      "model": "sdxl-turbo",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "PollinationsImage",
+      "model": "sdxl-turbo",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingFaceMedia",
+      "model": "sd-3.5-large",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingSpace",
+      "model": "sd-3.5-large",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingFaceMedia",
+      "model": "flux",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "PollinationsImage",
+      "model": "flux",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "flux",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "HuggingSpace",
+      "model": "flux",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "PollinationsImage",
+      "model": "flux-pro",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "flux-pro",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Pollinations",
+      "model": "flux-kontext",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Together",
+      "model": "flux-kontext",
+      "kind": "routing_reference",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/models.py",
+      "verification": "static snapshot; not live; ChatGPT normalizes OpenaiChat"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.6-flash",
+      "kind": "provider_declared",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static declaration; upstream availability unverified"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-lite",
+      "kind": "provider_declared",
+      "canonical_model": "gemini-3.5-flash-lite",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static declaration; upstream availability unverified"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.1-pro",
+      "kind": "provider_declared",
+      "canonical_model": "gemini-3.1-pro",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static declaration; upstream availability unverified"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.7-flash",
+      "kind": "provider_declared",
+      "canonical_model": "gemini-3.7-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static declaration; upstream availability unverified"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.8-flash",
+      "kind": "provider_declared",
+      "canonical_model": "gemini-3.8-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static declaration; upstream availability unverified"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.8-pro",
+      "kind": "provider_declared",
+      "canonical_model": "gemini-3.8-pro",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static declaration; upstream availability unverified"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-2.0",
+      "kind": "alias",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-2.0-flash",
+      "kind": "alias",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-2.0-flash-thinking",
+      "kind": "alias",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-2.0-flash-thinking-with-apps",
+      "kind": "alias",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-2.5-flash",
+      "kind": "alias",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-2.5-pro",
+      "kind": "alias",
+      "canonical_model": "gemini-3.1-pro",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.1-flash-lite",
+      "kind": "alias",
+      "canonical_model": "gemini-3.5-flash-lite",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash",
+      "kind": "alias",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-thinking",
+      "kind": "alias",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.6-flash-thinking",
+      "kind": "alias",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-auto",
+      "kind": "alias",
+      "canonical_model": "gemini-3.6-flash",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-thinking-lite",
+      "kind": "alias",
+      "canonical_model": "gemini-3.5-flash-lite",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-lite-thinking",
+      "kind": "alias",
+      "canonical_model": "gemini-3.5-flash-lite",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-flash-lite",
+      "kind": "alias",
+      "canonical_model": "gemini-3.5-flash-lite",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py",
+      "verification": "static alias; not distinct model"
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "deepseek-v3",
+      "kind": "provider_declared",
+      "canonical_model": "deepseek-v3",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/DeepSeek.py",
+      "verification": "older cached snapshot; recheck pinned commit"
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "deepseek-r1",
+      "kind": "provider_declared",
+      "canonical_model": "deepseek-r1",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/DeepSeek.py",
+      "verification": "older cached snapshot; recheck pinned commit"
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "deepseek-chat",
+      "kind": "alias",
+      "canonical_model": "deepseek-v3",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/DeepSeek.py",
+      "verification": "older cached snapshot; recheck pinned commit"
+    },
+    {
+      "provider": "KiloCode",
+      "model": "kilo-auto/free",
+      "kind": "default_route",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "verification": "routing alias; underlying model unverified"
+    },
+    {
+      "provider": "LLM7",
+      "model": "default",
+      "kind": "default_route",
+      "canonical_model": "",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py",
+      "verification": "routing alias; underlying model unverified"
+    },
+    {
+      "provider": "Ollama",
+      "model": "gpt-oss-120b",
+      "kind": "alias",
+      "canonical_model": "gpt-oss:120b",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/local/Ollama.py",
+      "verification": "static alias; local installation unverified"
+    },
+    {
+      "provider": "Ollama",
+      "model": "gpt-oss-20b",
+      "kind": "alias",
+      "canonical_model": "gpt-oss:20b",
+      "source": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/local/Ollama.py",
+      "verification": "static alias; local installation unverified"
+    }
+  ]
+}

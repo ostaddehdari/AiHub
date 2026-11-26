@@ -1,0 +1,83 @@
+[
+  {
+    "name": "LiteLLM",
+    "repo": "https://github.com/BerriAI/litellm",
+    "branch": "main",
+    "mode": "base / SDK Python",
+    "gate": "منتخب برای مسیر رسمی؛ بررسی مجوز بخش استفاده‌شده و pin",
+    "evidence": "https://www.litellm.ai/about",
+    "verified": "GitHub repository metadata; no build or license approval"
+  },
+  {
+    "name": "Portkey",
+    "repo": "https://github.com/Portkey-AI/gateway",
+    "branch": "main",
+    "mode": "optional / alternative",
+    "gate": "MIT در فایل بررسی‌شده؛ نه Gateway دوم اجباری",
+    "evidence": "https://github.com/Portkey-AI/gateway/blob/main/LICENSE",
+    "verified": "GitHub repository metadata; no build or license approval"
+  },
+  {
+    "name": "LibreChat",
+    "repo": "https://github.com/LibreChat-AI/LibreChat",
+    "branch": "main",
+    "mode": "selective components",
+    "gate": "بررسی license فایل/نسخه، وابستگی و attribution",
+    "evidence": "https://github.com/LibreChat-AI/LibreChat",
+    "verified": "GitHub repository metadata; no build or license approval"
+  },
+  {
+    "name": "Open WebUI",
+    "repo": "https://github.com/open-webui/open-webui",
+    "branch": "main",
+    "mode": "conditional components",
+    "gate": "محدودیت branding؛ بررسی قبل از ادغام",
+    "evidence": "https://github.com/open-webui/docs/blob/main/docs/license.mdx",
+    "verified": "GitHub repository metadata; no build or license approval"
+  },
+  {
+    "name": "LobeHub",
+    "repo": "https://github.com/lobehub/lobehub",
+    "branch": "canary",
+    "mode": "conditional components",
+    "gate": "مجوز تجاری برای برخی آثار مشتق؛ پیش‌فرض مرجع",
+    "evidence": "https://github.com/lobehub/lobehub/blob/canary/LICENSE",
+    "verified": "GitHub repository metadata; no build or license approval"
+  },
+  {
+    "name": "Dify",
+    "repo": "https://github.com/langgenius/dify",
+    "branch": "main",
+    "mode": "conditional future workflow",
+    "gate": "شروط اضافی چندمستاجری؛ نیازمند بررسی/مجوز مناسب",
+    "evidence": "https://github.com/langgenius/dify",
+    "verified": "GitHub repository metadata; no build or license approval"
+  },
+  {
+    "name": "Langfuse",
+    "repo": "https://github.com/langfuse/langfuse",
+    "branch": "main",
+    "mode": "optional telemetry",
+    "gate": "SDK انتخابی؛ self-host کامل نیازمند سرویس‌های بیشتر؛ پیش‌فرض خاموش",
+    "evidence": "https://langfuse.com/self-hosting",
+    "verified": "GitHub repository metadata; no build or license approval"
+  },
+  {
+    "name": "Gemini-API",
+    "repo": "https://github.com/HanaokaYuzu/Gemini-API",
+    "branch": "master",
+    "mode": "gated research adapter",
+    "gate": "مجوز اتصال وب و بازعرضه و امنیت هنوز تأیید نشده",
+    "evidence": "https://github.com/HanaokaYuzu/Gemini-API",
+    "verified": "GitHub repository metadata; no build or license approval"
+  },
+  {
+    "name": "aiodeepseek",
+    "repo": "https://github.com/boykopovar/aiodeepseek",
+    "branch": "main",
+    "mode": "gated research adapter",
+    "gate": "مجوز اتصال وب و بازعرضه و امنیت هنوز تأیید نشده",
+    "evidence": "https://github.com/boykopovar/aiodeepseek",
+    "verified": "GitHub repository metadata; no build or license approval"
+  }
+]

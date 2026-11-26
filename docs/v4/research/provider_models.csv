@@ -1,0 +1,133 @@
+﻿provider,model,kind,canonical_model,source,verification
+AgentTools,agent-tools,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+CopilotApp,gpt-4,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Yqcloud,gpt-4,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPT,gpt-4,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+CopilotApp,gpt-4o,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPT,gpt-4o,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPT,gpt-4o-mini,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPTLightweight,gpt-4o-mini,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Surfsense,gpt-4o-mini,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+OpenAIFM,gpt-4o-mini-tts,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+OpenaiAccount,o1,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+OpenaiAccount,o1-mini,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPT,o3-mini,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+OpenaiAccount,o3-mini-high,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPT,o4-mini,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Surfsense,o4-mini,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPT,o4-mini-high,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPT,gpt-4.1,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPT,gpt-4.1-mini,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Pollinations,gpt-4.1-nano,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+ChatGPT,gpt-4.5,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,gpt-oss-120b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+OpenRouter,gpt-oss-120b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Groq,gpt-oss-120b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+OpenaiAccount,dall-e-3,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+MicrosoftDesigner,dall-e-3,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+BingCreateImages,dall-e-3,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+PollinationsImage,gpt-image,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+MetaAI,meta-ai,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-2-70b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-3-8b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-3-70b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-3.1-8b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-3.1-70b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-3.1-405b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-3.2-3b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-3.2-90b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Pollinations,llama-4-scout,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-4-scout,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,llama-4-maverick,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,mistral-7b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,mixtral-8x7b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,mistral-small-24b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Pollinations,mistral-small-3.1-24b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,hermes-2-dpo,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-2.5-flash,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+GeminiPro,gemini-2.5-flash,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+GeminiCLI,gemini-2.5-flash,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-2.5-pro,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+GeminiPro,gemini-2.5-pro,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+GeminiCLI,gemini-2.5-pro,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+GeminiCLI,gemini-3-pro-preview,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.1-pro,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.1-flash-lite,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.6-flash,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.7-flash,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.8-flash,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.8-pro,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.5-flash-lite,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.5-flash,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.5-flash-thinking,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-auto,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.5-flash-thinking-lite,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-flash-lite,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingSpace,command-r7b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingSpace,command-a,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,qwen-2.5-coder-32b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingChat,qwen-2.5-coder-32b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,qwen-2.5-vl-72b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,qwen-3-235b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,qwen-3-32b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,qwq-32b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingChat,qwq-32b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,deepseek-v3,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Pollinations,deepseek-r1,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,deepseek-r1,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,deepseek-r1-distill-llama-70b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,deepseek-r1-distill-qwen-1.5b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,deepseek-r1-distill-qwen-14b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Grok,grok-2,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Grok,grok-3,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Grok,grok-3-r1,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Groq,kimi-k2,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+PuterJS,sonar,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+PuterJS,sonar-pro,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+PuterJS,sonar-reasoning,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+PuterJS,sonar-reasoning-pro,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,r1-1776,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+PuterJS,r1-1776,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Perplexity,r1-1776,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,nemotron-70b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingChat,nemotron-70b,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+OperaAria,aria,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingFaceMedia,sdxl-turbo,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+PollinationsImage,sdxl-turbo,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingFaceMedia,sd-3.5-large,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingSpace,sd-3.5-large,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingFaceMedia,flux,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+PollinationsImage,flux,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,flux,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+HuggingSpace,flux,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+PollinationsImage,flux-pro,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,flux-pro,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Pollinations,flux-kontext,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Together,flux-kontext,routing_reference,,https://github.com/xtekky/gpt4free/blob/main/g4f/models.py,static snapshot; not live; ChatGPT normalizes OpenaiChat
+Gemini,gemini-3.6-flash,provider_declared,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static declaration; upstream availability unverified
+Gemini,gemini-3.5-flash-lite,provider_declared,gemini-3.5-flash-lite,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static declaration; upstream availability unverified
+Gemini,gemini-3.1-pro,provider_declared,gemini-3.1-pro,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static declaration; upstream availability unverified
+Gemini,gemini-3.7-flash,provider_declared,gemini-3.7-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static declaration; upstream availability unverified
+Gemini,gemini-3.8-flash,provider_declared,gemini-3.8-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static declaration; upstream availability unverified
+Gemini,gemini-3.8-pro,provider_declared,gemini-3.8-pro,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static declaration; upstream availability unverified
+Gemini,gemini-2.0,alias,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-2.0-flash,alias,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-2.0-flash-thinking,alias,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-2.0-flash-thinking-with-apps,alias,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-2.5-flash,alias,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-2.5-pro,alias,gemini-3.1-pro,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-3.1-flash-lite,alias,gemini-3.5-flash-lite,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-3.5-flash,alias,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-3.5-flash-thinking,alias,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-3.6-flash-thinking,alias,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-auto,alias,gemini-3.6-flash,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-3.5-flash-thinking-lite,alias,gemini-3.5-flash-lite,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-3.5-flash-lite-thinking,alias,gemini-3.5-flash-lite,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+Gemini,gemini-flash-lite,alias,gemini-3.5-flash-lite,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/Gemini.py,static alias; not distinct model
+DeepSeek,deepseek-v3,provider_declared,deepseek-v3,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/DeepSeek.py,older cached snapshot; recheck pinned commit
+DeepSeek,deepseek-r1,provider_declared,deepseek-r1,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/DeepSeek.py,older cached snapshot; recheck pinned commit
+DeepSeek,deepseek-chat,alias,deepseek-v3,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/DeepSeek.py,older cached snapshot; recheck pinned commit
+KiloCode,kilo-auto/free,default_route,,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py,routing alias; underlying model unverified
+LLM7,default,default_route,,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/__init__.py,routing alias; underlying model unverified
+Ollama,gpt-oss-120b,alias,gpt-oss:120b,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/local/Ollama.py,static alias; local installation unverified
+Ollama,gpt-oss-20b,alias,gpt-oss:20b,https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/local/Ollama.py,static alias; local installation unverified
